@@ -1,22 +1,56 @@
 {
-  "updated": "2026-12-03T07:39:13.000Z",
+  "updated": "2026-12-04T07:39:31.000Z",
   "histoire": {
     "titre": {
-      "fr": "Un paquebot de trois pyramides",
-      "en": "An ocean liner made of three pyramids",
-      "de": "Ein Ozeandampfer aus drei Pyramiden",
-      "nl": "Een oceaanstomer van drie piramides",
-      "it": "Un transatlantico fatto di tre piramidi"
+      "fr": "Le médecin qui a imaginé La Plagne",
+      "en": "The doctor who dreamed up La Plagne",
+      "de": "Der Arzt, der La Plagne erdachte",
+      "nl": "De arts die La Plagne bedacht",
+      "it": "Il medico che immaginò La Plagne"
     },
     "texte": {
-      "fr": "Le Paquebot des Neiges a été dessiné en 1969 par l'architecte Michel Bezançon, à qui l'on doit aussi Plagne Centre, Plagne Bellecôte et Plagne Villages. L'ensemble est formé de trois pyramides imbriquées tournées vers le Mont-Blanc, et c'est sa silhouette de navire posé sur la neige qui lui a donné son surnom. Il porte aujourd'hui le label « Architecture contemporaine remarquable ».",
-      "en": "The Paquebot des Neiges was designed in 1969 by the architect Michel Bezançon, who also created Plagne Centre, Plagne Bellecôte and Plagne Villages. The complex is made up of three interlocking pyramids facing Mont Blanc, and its silhouette of a ship resting on the snow earned it its nickname. Today it holds the 'Remarkable Contemporary Architecture' label.",
-      "de": "Der Paquebot des Neiges wurde 1969 vom Architekten Michel Bezançon entworfen, von dem auch Plagne Centre, Plagne Bellecôte und Plagne Villages stammen. Der Komplex besteht aus drei ineinandergreifenden Pyramiden mit Blick auf den Mont Blanc, und seine Silhouette eines Schiffes auf dem Schnee brachte ihm seinen Spitznamen ein. Heute trägt er das Label „Bemerkenswerte zeitgenössische Architektur“.",
-      "nl": "De Paquebot des Neiges werd in 1969 ontworpen door architect Michel Bezançon, die ook Plagne Centre, Plagne Bellecôte en Plagne Villages tekende. Het complex bestaat uit drie in elkaar grijpende piramides met uitzicht op de Mont Blanc, en zijn silhouet van een schip op de sneeuw leverde hem zijn bijnaam op. Vandaag draagt het het label 'Opmerkelijke hedendaagse architectuur'.",
-      "it": "Il Paquebot des Neiges è stato progettato nel 1969 dall'architetto Michel Bezançon, autore anche di Plagne Centre, Plagne Bellecôte e Plagne Villages. Il complesso è formato da tre piramidi incastrate rivolte verso il Monte Bianco, ed è la sua sagoma di nave adagiata sulla neve ad avergli dato il soprannome. Oggi porta il marchio «Architettura contemporanea notevole»."
+      "fr": "Le docteur Pierre Borrione, alors maire d'Aime, est considéré comme le créateur de La Plagne. Pour redonner un avenir économique à la vallée, il alerte les pouvoirs publics, puis quatre communes, Aime, Bellentre, Longefoy et Mâcot, s'unissent en 1960 au sein du Syndicat intercommunal de La Grande Plagne. Il s'entoure notamment de l'architecte Michel Bezançon, futur auteur du Paquebot des Neiges.",
+      "en": "Doctor Pierre Borrione, then mayor of Aime, is regarded as the creator of La Plagne. To give the valley an economic future, he alerted the public authorities, and in 1960 four municipalities, Aime, Bellentre, Longefoy and Mâcot, joined forces in the Syndicat intercommunal de La Grande Plagne. He worked notably with the architect Michel Bezançon, who would later design the Paquebot des Neiges.",
+      "de": "Der Arzt Pierre Borrione, damals Bürgermeister von Aime, gilt als Schöpfer von La Plagne. Um dem Tal eine wirtschaftliche Zukunft zu geben, wandte er sich an die Behörden, und 1960 schlossen sich vier Gemeinden, Aime, Bellentre, Longefoy und Mâcot, im Syndicat intercommunal de La Grande Plagne zusammen. Zu seinen Mitstreitern gehörte der Architekt Michel Bezançon, der später den Paquebot des Neiges entwarf.",
+      "nl": "Dokter Pierre Borrione, destijds burgemeester van Aime, wordt beschouwd als de bedenker van La Plagne. Om het dal een economische toekomst te geven, alarmeerde hij de overheid, en in 1960 sloegen vier gemeenten, Aime, Bellentre, Longefoy en Mâcot, de handen ineen in het Syndicat intercommunal de La Grande Plagne. Hij werkte onder meer samen met architect Michel Bezançon, die later de Paquebot des Neiges zou ontwerpen.",
+      "it": "Il dottor Pierre Borrione, allora sindaco di Aime, è considerato il creatore di La Plagne. Per ridare un futuro economico alla valle, sollecitò le autorità pubbliche e nel 1960 quattro comuni, Aime, Bellentre, Longefoy e Mâcot, si unirono nel Syndicat intercommunal de La Grande Plagne. Lavorò in particolare con l'architetto Michel Bezançon, che in seguito avrebbe progettato il Paquebot des Neiges."
     }
   },
   "items": [
+    {
+      "id": "aime-2000-residence-mmv-reouverture-dameuse-electrique",
+      "date": "2026-12-04",
+      "cat": {
+        "fr": "Saison",
+        "en": "Season",
+        "de": "Saison",
+        "nl": "Seizoen",
+        "it": "Stagione"
+      },
+      "title": {
+        "fr": "Aime 2000 : la résidence-club MMV rouvre en décembre",
+        "en": "Aime 2000: the MMV club residence reopens in December",
+        "de": "Aime 2000: Die Club-Residenz von MMV öffnet im Dezember wieder",
+        "nl": "Aime 2000: de clubresidentie van MMV gaat in december weer open",
+        "it": "Aime 2000: la residenza club MMV riapre a dicembre"
+      },
+      "summary": {
+        "fr": "Fermée après un incendie en avril 2025, la résidence-club MMV de Plagne Aime 2000 doit rouvrir ce mois-ci après d'importants travaux. Côté domaine, La Plagne accueille aussi sa première dameuse électrique.",
+        "en": "Closed after a fire in April 2025, the MMV club residence in Plagne Aime 2000 is due to reopen this month after major works. On the slopes, La Plagne is also welcoming its first electric snow groomer.",
+        "de": "Die nach einem Brand im April 2025 geschlossene Club-Residenz von MMV in Plagne Aime 2000 soll diesen Monat nach umfangreichen Arbeiten wieder öffnen. Im Skigebiet kommt zudem die erste elektrische Pistenraupe von La Plagne zum Einsatz.",
+        "nl": "De clubresidentie van MMV in Plagne Aime 2000, gesloten na een brand in april 2025, gaat deze maand na grote werken weer open. Op de pistes verwelkomt La Plagne ook zijn eerste elektrische pistebully.",
+        "it": "Chiusa dopo un incendio nell'aprile 2025, la residenza club MMV di Plagne Aime 2000 dovrebbe riaprire questo mese dopo importanti lavori. Sulle piste, La Plagne accoglie anche il suo primo gatto delle nevi elettrico."
+      },
+      "body": {
+        "fr": "Bonne nouvelle pour la vie du quartier d'Aime 2000 : la résidence-club MMV, fermée à la suite d'un incendie survenu en avril 2025, doit rouvrir ses portes en décembre 2026, après d'importants travaux de rénovation. L'établissement représente 480 lits touristiques, ce qui compte pour l'animation du site pendant la saison.\n\nLa réouverture s'accompagne d'une nouvelle approche de la restauration : produits de saison, carte à base végétale et soirées entièrement végétariennes. L'objectif affiché est de s'approvisionner à 80 % en produits biologiques, labellisés ou locaux d'ici cinq ans.\n\nSur le domaine skiable, l'hiver marque aussi l'arrivée d'une dameuse électrique à La Plagne, aux côtés de 32 dameuses qui roulent au HVO, un carburant d'origine renouvelable. La prise en main par les conducteurs est programmée début décembre. Ces engins, assemblés en Savoie, promettent un fonctionnement quasi silencieux et sans émission de particules fines.\n\nPour votre séjour au studio, cela signifie un Paquebot des Neiges plus vivant dès le début de saison, et des pistes préparées de façon plus discrète la nuit. La date exacte de réouverture de la résidence n'a pas été précisée : renseignez-vous sur place si vous comptez profiter de ses services.",
+        "en": "Good news for life in Aime 2000: the MMV club residence, closed after a fire in April 2025, is due to reopen in December 2026 following major renovation works. The establishment accounts for 480 tourist beds, which matters for the liveliness of the site during the season.\n\nThe reopening comes with a new approach to food: seasonal produce, a plant-based menu and fully vegetarian evenings. The stated aim is to source 80% of produce from organic, certified or local suppliers within five years.\n\nOn the ski area, this winter also sees the arrival of an electric snow groomer in La Plagne, alongside 32 groomers running on HVO, a fuel of renewable origin. Driver training is scheduled for early December. These machines, assembled in Savoie, promise virtually silent operation with no fine particle emissions.\n\nFor your stay in the studio, this means a livelier Paquebot des Neiges from the start of the season, and slopes groomed more quietly at night. The exact reopening date of the residence has not been specified: ask on site if you plan to use its services.",
+        "de": "Eine gute Nachricht für das Leben in Aime 2000: Die Club-Residenz von MMV, die nach einem Brand im April 2025 geschlossen wurde, soll im Dezember 2026 nach umfangreichen Renovierungsarbeiten wieder öffnen. Das Haus bietet 480 touristische Betten, was für die Belebung des Ortes während der Saison zählt.\n\nMit der Wiedereröffnung kommt ein neues gastronomisches Konzept: saisonale Produkte, eine pflanzenbasierte Karte und rein vegetarische Abende. Erklärtes Ziel ist es, innerhalb von fünf Jahren 80 % der Produkte aus biologischer, zertifizierter oder lokaler Herkunft zu beziehen.\n\nIm Skigebiet kommt in diesem Winter zudem eine elektrische Pistenraupe nach La Plagne, neben 32 Pistenraupen, die mit HVO fahren, einem Kraftstoff erneuerbaren Ursprungs. Die Einweisung der Fahrer ist für Anfang Dezember geplant. Die in Savoyen montierten Maschinen versprechen einen nahezu geräuschlosen Betrieb ohne Feinstaubemissionen.\n\nFür Ihren Aufenthalt im Studio bedeutet das einen lebendigeren Paquebot des Neiges ab Saisonbeginn und nachts leiser präparierte Pisten. Das genaue Datum der Wiedereröffnung der Residenz wurde nicht genannt: Erkundigen Sie sich vor Ort, wenn Sie ihre Angebote nutzen möchten.",
+        "nl": "Goed nieuws voor het leven in Aime 2000: de clubresidentie van MMV, gesloten na een brand in april 2025, gaat in december 2026 weer open na grote renovatiewerken. Het complex telt 480 toeristische bedden, wat telt voor de levendigheid van de plek tijdens het seizoen.\n\nDe heropening gaat gepaard met een nieuwe aanpak van de keuken: seizoensproducten, een plantaardige kaart en volledig vegetarische avonden. Het doel is om binnen vijf jaar 80 % van de producten biologisch, gelabeld of lokaal in te kopen.\n\nOp het skigebied komt deze winter ook een elektrische pistebully naar La Plagne, naast 32 pistebully's die op HVO rijden, een brandstof van hernieuwbare oorsprong. De opleiding van de bestuurders staat gepland voor begin december. Deze machines, geassembleerd in Savoie, beloven een vrijwel geruisloze werking zonder uitstoot van fijnstof.\n\nVoor uw verblijf in de studio betekent dit een levendigere Paquebot des Neiges vanaf het begin van het seizoen, en 's nachts stiller geprepareerde pistes. De precieze heropeningsdatum van de residentie is niet bekendgemaakt: informeer ter plaatse als u van de diensten gebruik wilt maken.",
+        "it": "Buone notizie per la vita di Aime 2000: la residenza club MMV, chiusa dopo un incendio nell'aprile 2025, dovrebbe riaprire a dicembre 2026 dopo importanti lavori di ristrutturazione. La struttura conta 480 posti letto turistici, un dato che conta per l'animazione del sito durante la stagione.\n\nLa riapertura porta con sé un nuovo approccio alla ristorazione: prodotti di stagione, un menu a base vegetale e serate interamente vegetariane. L'obiettivo dichiarato è rifornirsi per l'80 % con prodotti biologici, certificati o locali entro cinque anni.\n\nSul comprensorio, quest'inverno segna anche l'arrivo di un gatto delle nevi elettrico a La Plagne, accanto a 32 mezzi alimentati a HVO, un carburante di origine rinnovabile. La formazione dei conducenti è prevista per inizio dicembre. Queste macchine, assemblate in Savoia, promettono un funzionamento quasi silenzioso e senza emissioni di particolato fine.\n\nPer il vostro soggiorno nello studio, significa un Paquebot des Neiges più animato fin dall'inizio della stagione e piste battute in modo più discreto di notte. La data esatta di riapertura della residenza non è stata precisata: informatevi sul posto se contate di usufruire dei suoi servizi."
+      },
+      "source": "La Plagne (espace presse)",
+      "url": "https://www.presse-laplagne.com/fr/communiques-de-presse/actualites-automne-hiver-2026-2027/"
+    },
     {
       "id": "preouverture-5-6-decembre-telemetro-forfait-29",
       "date": "2026-12-02",
@@ -152,40 +186,6 @@
       },
       "source": "La Plagne",
       "url": "https://en.la-plagne.com/explore-the-multitude-of-activities-on-offer/plunge-into-the-heart-of-winter/bobsleigh-skeleton-sled"
-    },
-    {
-      "id": "ski-rando-itineraires-la-plagne",
-      "date": "2026-11-11",
-      "cat": {
-        "fr": "Aventure",
-        "en": "Adventure",
-        "de": "Abenteuer",
-        "nl": "Avontuur",
-        "it": "Avventura"
-      },
-      "title": {
-        "fr": "Ski de randonnée : des itinéraires balisés à La Plagne",
-        "en": "Ski touring: marked routes in La Plagne",
-        "de": "Skitouren: markierte Routen in La Plagne",
-        "nl": "Skitochten: gemarkeerde routes in La Plagne",
-        "it": "Scialpinismo: itinerari segnalati a La Plagne"
-      },
-      "summary": {
-        "fr": "Des itinéraires balisés et gratuits permettent de monter à peaux de phoque, de mi-décembre à mi-avril selon l'enneigement, avec un niveau de piste bleue requis.",
-        "en": "Free marked routes let you skin uphill from mid-December to mid-April depending on snow cover, with blue-run skiing level required.",
-        "de": "Kostenlose markierte Routen ermöglichen den Aufstieg mit Fellen von Mitte Dezember bis Mitte April je nach Schneelage, Pistenniveau blau erforderlich.",
-        "nl": "Gratis gemarkeerde routes maken het mogelijk met skins naar boven te gaan, van half december tot half april afhankelijk van de sneeuw, met blauwe-pistesniveau vereist.",
-        "it": "Itinerari segnalati e gratuiti permettono di salire con le pelli, da metà dicembre a metà aprile a seconda dell'innevamento, con livello da pista blu richiesto."
-      },
-      "body": {
-        "fr": "La Plagne propose plusieurs itinéraires balisés de ski de randonnée, répartis entre ses villages. Les plus accessibles, comme Plagne Bellecôte – Col de Forcle, Plagne Centre – Col de Forcle ou Les Coches – Plan Bois, sont classés faciles. Montchavin – Les Pierres Blanches et Champagny – La Porcière, d'environ 6 km et de 800 à 930 m de dénivelé, sont classés difficiles.\n\nCes itinéraires sont gratuits : ni forfait ni droit d'entrée ne sont demandés, le forfait n'étant utile que pour les remontées mécaniques. Ils sont ouverts de mi-décembre à mi-avril environ, selon l'enneigement, et fermés quand le domaine l'est. Il faut savoir skier une piste bleue.\n\nLes itinéraires partagent parfois des tronçons avec les pistes de ski alpin et de ski de fond : restez sur les bords et traversez avec prudence. Retirez vos peaux avant de redescendre sur les pistes.\n\nCôté sécurité, consultez le bulletin d'estimation du risque d'avalanche et emportez détecteur de victimes d'avalanche, pelle et sonde ; un sac airbag est conseillé. Le matériel de randonnée peut se louer sur place. Pour les horaires et conditions du jour, rapprochez-vous de l'office de tourisme.",
-        "en": "La Plagne offers several marked ski touring routes spread across its villages. The most accessible, such as Plagne Bellecôte – Col de Forcle, Plagne Centre – Col de Forcle or Les Coches – Plan Bois, are rated easy. Montchavin – Les Pierres Blanches and Champagny – La Porcière, around 6 km with 800 to 930 m of climbing, are rated difficult.\n\nThese routes are free: no pass or entrance fee is required, a lift pass being useful only for the ski lifts. They are open from about mid-December to mid-April depending on snow cover, and closed when the ski area is. You need to be able to ski a blue run.\n\nThe routes sometimes share sections with alpine and cross-country ski runs: stay on the edges and cross with care. Remove your skins before skiing back down the slopes.\n\nFor safety, check the avalanche risk bulletin and carry an avalanche transceiver, shovel and probe; an airbag pack is recommended. Touring equipment can be rented locally. For daily hours and conditions, contact the tourist office.",
-        "de": "La Plagne bietet mehrere markierte Skitourenrouten in seinen Dörfern. Die zugänglichsten, etwa Plagne Bellecôte – Col de Forcle, Plagne Centre – Col de Forcle oder Les Coches – Plan Bois, gelten als leicht. Montchavin – Les Pierres Blanches und Champagny – La Porcière, rund 6 km mit 800 bis 930 m Höhenunterschied, gelten als schwierig.\n\nDiese Routen sind kostenlos: Weder Skipass noch Eintritt sind nötig, ein Skipass ist nur für die Lifte sinnvoll. Sie sind etwa von Mitte Dezember bis Mitte April je nach Schneelage geöffnet und geschlossen, wenn das Skigebiet es ist. Sie sollten eine blaue Piste fahren können.\n\nDie Routen teilen sich teils Abschnitte mit alpinen Pisten und Loipen: Bleiben Sie am Rand und queren Sie vorsichtig. Nehmen Sie die Felle ab, bevor Sie auf den Pisten abfahren.\n\nZur Sicherheit: Lawinenlagebericht prüfen und Lawinenverschüttetensuchgerät, Schaufel und Sonde mitführen; ein Airbag-Rucksack wird empfohlen. Tourenausrüstung kann vor Ort gemietet werden. Für Zeiten und aktuelle Bedingungen wenden Sie sich an das Tourismusbüro.",
-        "nl": "La Plagne biedt verschillende gemarkeerde skitochtroutes verspreid over de dorpen. De meest toegankelijke, zoals Plagne Bellecôte – Col de Forcle, Plagne Centre – Col de Forcle of Les Coches – Plan Bois, zijn als makkelijk ingedeeld. Montchavin – Les Pierres Blanches en Champagny – La Porcière, ongeveer 6 km met 800 tot 930 m hoogteverschil, zijn als moeilijk ingedeeld.\n\nDeze routes zijn gratis: geen skipas of toegangsprijs nodig, een skipas is alleen nuttig voor de liften. Ze zijn open van ongeveer half december tot half april afhankelijk van de sneeuw, en gesloten wanneer het skigebied dat is. U moet een blauwe piste kunnen skiën.\n\nDe routes delen soms stukken met alpineskipistes en langlaufloipes: blijf aan de rand en steek voorzichtig over. Haal uw skins eraf voordat u over de pistes afdaalt.\n\nVoor de veiligheid: raadpleeg het lawinebulletin en neem een lawinepieper, schep en sonde mee; een airbagrugzak wordt aanbevolen. Tourmateriaal kunt u ter plaatse huren. Voor uren en actuele omstandigheden kunt u terecht bij het toeristenbureau.",
-        "it": "La Plagne offre diversi itinerari segnalati di scialpinismo distribuiti tra i suoi villaggi. I più accessibili, come Plagne Bellecôte – Col de Forcle, Plagne Centre – Col de Forcle o Les Coches – Plan Bois, sono classificati facili. Montchavin – Les Pierres Blanches e Champagny – La Porcière, circa 6 km con 800-930 m di dislivello, sono classificati difficili.\n\nQuesti itinerari sono gratuiti: non servono skipass né biglietto d'ingresso; lo skipass serve solo per gli impianti. Sono aperti da circa metà dicembre a metà aprile a seconda dell'innevamento e chiusi quando il comprensorio lo è. Bisogna saper sciare su una pista blu.\n\nGli itinerari condividono a volte tratti con le piste da discesa e da fondo: restate ai bordi e attraversate con prudenza. Togliete le pelli prima di scendere sulle piste.\n\nPer la sicurezza, consultate il bollettino valanghe e portate ARTVA, pala e sonda; è consigliato lo zaino airbag. L'attrezzatura da scialpinismo si può noleggiare in loco. Per orari e condizioni del giorno, rivolgetevi all'ufficio del turismo."
-      },
-      "source": "La Plagne",
-      "url": "https://en.la-plagne.com/explore-the-multitude-of-activities-on-offer/ski/ski-touring"
     },
     {
       "id": "evenements-hiver-2026-27",
