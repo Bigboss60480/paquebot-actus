@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T17:37:00.000Z",
+  "updated": "2026-12-08T17:56:48.000Z",
   "histoire": {
     "titre": {
       "fr": "Le bonnet rouge, emblème de La Plagne",
@@ -288,6 +288,74 @@
       },
       "source": "La Plagne",
       "url": "https://en.la-plagne.com/explore-the-multitude-of-activities-on-offer/plunge-into-the-heart-of-winter/bobsleigh-skeleton-sled"
+    },
+    {
+      "id": "ski-rando-itineraires-la-plagne",
+      "date": "2026-11-11",
+      "cat": {
+        "fr": "Aventure",
+        "en": "Adventure",
+        "de": "Abenteuer",
+        "nl": "Avontuur",
+        "it": "Avventura"
+      },
+      "title": {
+        "fr": "Ski de randonnée : des itinéraires balisés à La Plagne",
+        "en": "Ski touring: marked routes in La Plagne",
+        "de": "Skitouren: markierte Routen in La Plagne",
+        "nl": "Skitochten: gemarkeerde routes in La Plagne",
+        "it": "Scialpinismo: itinerari segnalati a La Plagne"
+      },
+      "summary": {
+        "fr": "Des itinéraires balisés et gratuits permettent de monter à peaux de phoque, de mi-décembre à mi-avril selon l'enneigement, avec un niveau de piste bleue requis.",
+        "en": "Free marked routes let you skin uphill from mid-December to mid-April depending on snow cover, with blue-run skiing level required.",
+        "de": "Kostenlose markierte Routen ermöglichen den Aufstieg mit Fellen von Mitte Dezember bis Mitte April je nach Schneelage, Pistenniveau blau erforderlich.",
+        "nl": "Gratis gemarkeerde routes maken het mogelijk met skins naar boven te gaan, van half december tot half april afhankelijk van de sneeuw, met blauwe-pistesniveau vereist.",
+        "it": "Itinerari segnalati e gratuiti permettono di salire con le pelli, da metà dicembre a metà aprile a seconda dell'innevamento, con livello da pista blu richiesto."
+      },
+      "body": {
+        "fr": "La Plagne propose plusieurs itinéraires balisés de ski de randonnée, répartis entre ses villages. Les plus accessibles, comme Plagne Bellecôte – Col de Forcle, Plagne Centre – Col de Forcle ou Les Coches – Plan Bois, sont classés faciles. Montchavin – Les Pierres Blanches et Champagny – La Porcière, d'environ 6 km et de 800 à 930 m de dénivelé, sont classés difficiles.\n\nCes itinéraires sont gratuits : ni forfait ni droit d'entrée ne sont demandés, le forfait n'étant utile que pour les remontées mécaniques. Ils sont ouverts de mi-décembre à mi-avril environ, selon l'enneigement, et fermés quand le domaine l'est. Il faut savoir skier une piste bleue.\n\nLes itinéraires partagent parfois des tronçons avec les pistes de ski alpin et de ski de fond : restez sur les bords et traversez avec prudence. Retirez vos peaux avant de redescendre sur les pistes.\n\nCôté sécurité, consultez le bulletin d'estimation du risque d'avalanche et emportez détecteur de victimes d'avalanche, pelle et sonde ; un sac airbag est conseillé. Le matériel de randonnée peut se louer sur place. Pour les horaires et conditions du jour, rapprochez-vous de l'office de tourisme.",
+        "en": "La Plagne offers several marked ski touring routes spread across its villages. The most accessible, such as Plagne Bellecôte – Col de Forcle, Plagne Centre – Col de Forcle or Les Coches – Plan Bois, are rated easy. Montchavin – Les Pierres Blanches and Champagny – La Porcière, around 6 km with 800 to 930 m of climbing, are rated difficult.\n\nThese routes are free: no pass or entrance fee is required, a lift pass being useful only for the ski lifts. They are open from about mid-December to mid-April depending on snow cover, and closed when the ski area is. You need to be able to ski a blue run.\n\nThe routes sometimes share sections with alpine and cross-country ski runs: stay on the edges and cross with care. Remove your skins before skiing back down the slopes.\n\nFor safety, check the avalanche risk bulletin and carry an avalanche transceiver, shovel and probe; an airbag pack is recommended. Touring equipment can be rented locally. For daily hours and conditions, contact the tourist office.",
+        "de": "La Plagne bietet mehrere markierte Skitourenrouten in seinen Dörfern. Die zugänglichsten, etwa Plagne Bellecôte – Col de Forcle, Plagne Centre – Col de Forcle oder Les Coches – Plan Bois, gelten als leicht. Montchavin – Les Pierres Blanches und Champagny – La Porcière, rund 6 km mit 800 bis 930 m Höhenunterschied, gelten als schwierig.\n\nDiese Routen sind kostenlos: Weder Skipass noch Eintritt sind nötig, ein Skipass ist nur für die Lifte sinnvoll. Sie sind etwa von Mitte Dezember bis Mitte April je nach Schneelage geöffnet und geschlossen, wenn das Skigebiet es ist. Sie sollten eine blaue Piste fahren können.\n\nDie Routen teilen sich teils Abschnitte mit alpinen Pisten und Loipen: Bleiben Sie am Rand und queren Sie vorsichtig. Nehmen Sie die Felle ab, bevor Sie auf den Pisten abfahren.\n\nZur Sicherheit: Lawinenlagebericht prüfen und Lawinenverschüttetensuchgerät, Schaufel und Sonde mitführen; ein Airbag-Rucksack wird empfohlen. Tourenausrüstung kann vor Ort gemietet werden. Für Zeiten und aktuelle Bedingungen wenden Sie sich an das Tourismusbüro.",
+        "nl": "La Plagne biedt verschillende gemarkeerde skitochtroutes verspreid over de dorpen. De meest toegankelijke, zoals Plagne Bellecôte – Col de Forcle, Plagne Centre – Col de Forcle of Les Coches – Plan Bois, zijn als makkelijk ingedeeld. Montchavin – Les Pierres Blanches en Champagny – La Porcière, ongeveer 6 km met 800 tot 930 m hoogteverschil, zijn als moeilijk ingedeeld.\n\nDeze routes zijn gratis: geen skipas of toegangsprijs nodig, een skipas is alleen nuttig voor de liften. Ze zijn open van ongeveer half december tot half april afhankelijk van de sneeuw, en gesloten wanneer het skigebied dat is. U moet een blauwe piste kunnen skiën.\n\nDe routes delen soms stukken met alpineskipistes en langlaufloipes: blijf aan de rand en steek voorzichtig over. Haal uw skins eraf voordat u over de pistes afdaalt.\n\nVoor de veiligheid: raadpleeg het lawinebulletin en neem een lawinepieper, schep en sonde mee; een airbagrugzak wordt aanbevolen. Tourmateriaal kunt u ter plaatse huren. Voor uren en actuele omstandigheden kunt u terecht bij het toeristenbureau.",
+        "it": "La Plagne offre diversi itinerari segnalati di scialpinismo distribuiti tra i suoi villaggi. I più accessibili, come Plagne Bellecôte – Col de Forcle, Plagne Centre – Col de Forcle o Les Coches – Plan Bois, sono classificati facili. Montchavin – Les Pierres Blanches e Champagny – La Porcière, circa 6 km con 800-930 m di dislivello, sono classificati difficili.\n\nQuesti itinerari sono gratuiti: non servono skipass né biglietto d'ingresso; lo skipass serve solo per gli impianti. Sono aperti da circa metà dicembre a metà aprile a seconda dell'innevamento e chiusi quando il comprensorio lo è. Bisogna saper sciare su una pista blu.\n\nGli itinerari condividono a volte tratti con le piste da discesa e da fondo: restate ai bordi e attraversate con prudenza. Togliete le pelli prima di scendere sulle piste.\n\nPer la sicurezza, consultate il bollettino valanghe e portate ARTVA, pala e sonda; è consigliato lo zaino airbag. L'attrezzatura da scialpinismo si può noleggiare in loco. Per orari e condizioni del giorno, rivolgetevi all'ufficio del turismo."
+      },
+      "source": "La Plagne",
+      "url": "https://en.la-plagne.com/explore-the-multitude-of-activities-on-offer/ski/ski-touring"
+    },
+    {
+      "id": "coupe-du-monde-luge-2027",
+      "date": "2026-11-05",
+      "cat": {
+        "fr": "Aventure",
+        "en": "Adventure",
+        "de": "Abenteuer",
+        "nl": "Avontuur",
+        "it": "Avventura"
+      },
+      "title": {
+        "fr": "Coupe du monde de luge à La Plagne en février 2027",
+        "en": "Luge World Cup in La Plagne in February 2027",
+        "de": "Rodel-Weltcup in La Plagne im Februar 2027",
+        "nl": "Wereldbeker rodelen in La Plagne in februari 2027",
+        "it": "Coppa del Mondo di slittino a La Plagne a febbraio 2027"
+      },
+      "summary": {
+        "fr": "La Plagne accueille une étape de la Coupe du monde de luge du 17 au 21 février 2027, selon le calendrier provisoire de la fédération internationale.",
+        "en": "La Plagne hosts a stage of the Luge World Cup from 17 to 21 February 2027, according to the international federation's provisional calendar.",
+        "de": "La Plagne richtet vom 17. bis 21. Februar 2027 einen Weltcup-Stopp im Rodeln aus, laut vorläufigem Kalender des Weltverbands.",
+        "nl": "La Plagne ontvangt van 17 tot 21 februari 2027 een etappe van de wereldbeker rodelen, volgens de voorlopige kalender van de internationale federatie.",
+        "it": "La Plagne ospita una tappa della Coppa del Mondo di slittino dal 17 al 21 febbraio 2027, secondo il calendario provvisorio della federazione internazionale."
+      },
+      "body": {
+        "fr": "La saison 2026-2027 de Coupe du monde de luge fait étape à La Plagne en février 2027. Selon le calendrier provisoire de la fédération internationale, c'est la huitième étape du circuit, du 17 au 21 février, entre Cortina d'Ampezzo et Königssee.\n\nLe programme indicatif prévoit des entraînements officiels les 17 et 18 février, puis une Coupe des nations le 19. Les manches du simple hommes sont annoncées les 20 et 21 février, avec le simple dames le 21, ainsi que des épreuves de doubles et de relais. Ces horaires restent susceptibles de changer.\n\nPour un séjour à Aime 2000, c'est l'occasion d'ajouter à votre semaine de ski un événement sportif de haut niveau : pensez à consulter le programme officiel et les informations pratiques avant de venir, et à réserver tôt si vous visez cette période.",
+        "en": "The 2026-2027 Luge World Cup season stops in La Plagne in February 2027. According to the international federation's provisional calendar, it is the eighth stage of the circuit, from 17 to 21 February, between Cortina d'Ampezzo and Königssee.\n\nThe indicative programme includes official training on 17 and 18 February, then a Nations Cup on the 19th. The men's singles runs are announced for 20 and 21 February, with the women's singles on the 21st, plus doubles and relay events. These times are subject to change.\n\nFor a stay in Aime 2000, it is a chance to add a top-level sporting event to your ski week: check the official programme and practical information before you come, and book early if you are aiming for this period.",
+        "de": "Die Rodel-Weltcup-Saison 2026-2027 macht im Februar 2027 in La Plagne Station. Laut vorläufigem Kalender des Weltverbands ist es die achte Station der Serie, vom 17. bis 21. Februar, zwischen Cortina d'Ampezzo und Königssee.\n\nDas vorläufige Programm sieht offizielle Trainings am 17. und 18. Februar vor, danach am 19. einen Nationencup. Die Läufe der Herren-Einsitzer sind für den 20. und 21. Februar angekündigt, das Damen-Einsitzer am 21., dazu Doppelsitzer- und Staffelwettbewerbe. Änderungen bleiben vorbehalten.\n\nFür einen Aufenthalt in Aime 2000 ist das eine Gelegenheit, Ihre Skiwoche um ein Sportereignis auf höchstem Niveau zu ergänzen: Informieren Sie sich vor der Anreise über das offizielle Programm und buchen Sie früh, wenn Sie diesen Zeitraum anpeilen.",
+        "nl": "Het wereldbekerseizoen rodelen 2026-2027 doet in februari 2027 La Plagne aan. Volgens de voorlopige kalender van de internationale federatie is het de achtste etappe van het circuit, van 17 tot 21 februari, tussen Cortina d'Ampezzo en Königssee.\n\nHet indicatieve programma voorziet officiële trainingen op 17 en 18 februari en daarna een Nations Cup op de 19e. De runs van het herenenkel zijn aangekondigd voor 20 en 21 februari, het damesenkel op de 21e, plus dubbel- en estafettewedstrijden. Wijzigingen blijven voorbehouden.\n\nVoor een verblijf in Aime 2000 is dit een kans om een sportevenement van topniveau aan uw skiweek toe te voegen: raadpleeg vóór uw komst het officiële programma en boek vroeg als u deze periode op het oog hebt.",
+        "it": "La stagione 2026-2027 di Coppa del Mondo di slittino fa tappa a La Plagne a febbraio 2027. Secondo il calendario provvisorio della federazione internazionale è l'ottava tappa del circuito, dal 17 al 21 febbraio, tra Cortina d'Ampezzo e Königssee.\n\nIl programma indicativo prevede allenamenti ufficiali il 17 e 18 febbraio, poi una Nations Cup il 19. Le manche del singolo maschile sono annunciate il 20 e 21 febbraio, con il singolo femminile il 21, oltre a gare di doppio e staffetta. Gli orari possono cambiare.\n\nPer un soggiorno ad Aime 2000 è l'occasione di aggiungere alla settimana di sci un evento sportivo di alto livello: consultate il programma ufficiale prima di venire e prenotate presto se puntate a questo periodo."
+      },
+      "source": "FIL",
+      "url": "https://www.fil-luge.org/cdn/uploads/detailed-schedule-eberspaecher-wc-26-27-status31july.pdf"
     },
     {
       "id": "train-nuit-travelski",
