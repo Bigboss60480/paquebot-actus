@@ -1,22 +1,56 @@
 {
-  "updated": "2026-12-11T07:38:21.000Z",
+  "updated": "2026-12-12T07:39:19.000Z",
   "histoire": {
     "titre": {
-      "fr": "Une piste olympique qui forme encore des champions",
-      "en": "An Olympic track still training champions",
-      "de": "Eine olympische Bahn, auf der noch immer Champions trainieren",
-      "nl": "Een olympische baan waar nog altijd kampioenen trainen",
-      "it": "Una pista olimpica che forma ancora campioni"
+      "fr": "Plagne Centre fête ses 65 ans",
+      "en": "Plagne Centre turns 65",
+      "de": "Plagne Centre wird 65",
+      "nl": "Plagne Centre wordt 65",
+      "it": "Plagne Centre compie 65 anni"
     },
     "texte": {
-      "fr": "Bien après les Jeux d'Albertville, la piste de bobsleigh de La Plagne n'a jamais cessé de servir : elle est le centre d'entraînement de l'équipe de France et accueille chaque saison une vingtaine d'équipes internationales, soit plusieurs centaines d'athlètes. En journée, la glace leur est réservée ; le public, lui, peut s'y élancer en bob raft ou en luge de vitesse, de mi-décembre à fin mars selon les températures.",
-      "en": "Long after the Albertville Games, La Plagne's bobsleigh track has never stopped being used: it is the French team's training centre and welcomes around twenty international teams each season, several hundred athletes in all. During the day the ice is reserved for them; the public can try it by bob raft or speed luge, from mid-December to the end of March depending on temperatures.",
-      "de": "Lange nach den Spielen von Albertville wird die Bobbahn von La Plagne weiterhin genutzt: Sie ist das Trainingszentrum der französischen Nationalmannschaft und empfängt jede Saison rund zwanzig internationale Teams, insgesamt mehrere hundert Athleten. Tagsüber ist das Eis für sie reserviert; die Öffentlichkeit kann von Mitte Dezember bis Ende März, je nach Temperaturen, im Bob-Raft oder auf dem Speed-Rodel hinunterfahren.",
-      "nl": "Lang na de Spelen van Albertville wordt de bobsleebaan van La Plagne nog altijd gebruikt: ze is het trainingscentrum van de Franse ploeg en ontvangt elk seizoen een twintigtal internationale teams, samen enkele honderden atleten. Overdag is het ijs voor hen gereserveerd; het publiek kan er van half december tot eind maart, afhankelijk van de temperaturen, naar beneden in een bobraft of op een snelheidsslee.",
-      "it": "Molto dopo i Giochi di Albertville, la pista di bob di La Plagne non ha mai smesso di essere usata: è il centro di allenamento della squadra francese e accoglie ogni stagione una ventina di squadre internazionali, diverse centinaia di atleti in tutto. Di giorno il ghiaccio è riservato a loro; il pubblico può provarla in bob raft o in slittino veloce, da metà dicembre a fine marzo secondo le temperature."
+      "fr": "Le 22 décembre 2026, Plagne Centre aura 65 ans : la station a ouvert le 22 décembre 1961 et est considérée comme la première station intégrée de France, avec hébergements, commerces et remontées pensés ensemble au pied des pistes. Tout le reste de la Grande Plagne, dont le Paquebot des Neiges d'Aime 2000, s'est construit à partir de ce modèle.",
+      "en": "On 22 December 2026, Plagne Centre will be 65 years old: the resort opened on 22 December 1961 and is regarded as France's first integrated ski resort, with accommodation, shops and lifts designed together at the foot of the slopes. The rest of Grande Plagne, including the Paquebot des Neiges in Aime 2000, was built on this model.",
+      "de": "Am 22. Dezember 2026 wird Plagne Centre 65 Jahre alt: Der Ort wurde am 22. Dezember 1961 eröffnet und gilt als erste integrierte Skistation Frankreichs, mit Unterkünften, Geschäften und Liften, die gemeinsam am Fuß der Pisten geplant wurden. Die übrige Grande Plagne, darunter der Paquebot des Neiges in Aime 2000, entstand nach diesem Vorbild.",
+      "nl": "Op 22 december 2026 wordt Plagne Centre 65 jaar: het station ging open op 22 december 1961 en geldt als het eerste geïntegreerde skistation van Frankrijk, met accommodatie, winkels en liften die samen aan de voet van de pistes werden ontworpen. De rest van de Grande Plagne, waaronder de Paquebot des Neiges in Aime 2000, werd naar dit model gebouwd.",
+      "it": "Il 22 dicembre 2026 Plagne Centre compirà 65 anni: la stazione ha aperto il 22 dicembre 1961 ed è considerata la prima stazione integrata di Francia, con alloggi, negozi e impianti pensati insieme ai piedi delle piste. Il resto della Grande Plagne, compreso il Paquebot des Neiges di Aime 2000, è stato costruito su questo modello."
     }
   },
   "items": [
+    {
+      "id": "ouverture-12-decembre-forfaits-samedi-dimanche",
+      "date": "2026-12-12",
+      "cat": {
+        "fr": "Forfaits",
+        "en": "Lift passes",
+        "de": "Skipässe",
+        "nl": "Skipassen",
+        "it": "Skipass"
+      },
+      "title": {
+        "fr": "C'est parti : le domaine ouvre et deux forfaits malins pour le week-end",
+        "en": "We're off: the ski area opens, with two smart passes for weekends",
+        "de": "Los geht's: Das Skigebiet öffnet, mit zwei cleveren Pässen fürs Wochenende",
+        "nl": "Het is begonnen: het skigebied opent, met twee slimme passen voor het weekend",
+        "it": "Si parte: il comprensorio apre, con due skipass convenienti per il fine settimana"
+      },
+      "summary": {
+        "fr": "Le domaine de La Plagne est ouvert depuis ce samedi 12 décembre, avec la liaison Paradiski. Le samedi, un forfait journée unique à 44 € ; le dimanche hors vacances scolaires, 55 €.",
+        "en": "The La Plagne ski area is open from this Saturday 12 December, along with the Paradiski link. On Saturdays, a single day pass at €44; on Sundays outside school holidays, €55.",
+        "de": "Das Skigebiet La Plagne ist ab diesem Samstag, 12. Dezember, geöffnet, zusammen mit der Paradiski-Verbindung. Samstags gibt es einen Einheits-Tagespass für 44 €, sonntags außerhalb der Schulferien für 55 €.",
+        "nl": "Het skigebied van La Plagne is open vanaf deze zaterdag 12 december, samen met de Paradiski-verbinding. Op zaterdag een dagpas tegen één prijs van 44 €, op zondag buiten de schoolvakanties 55 €.",
+        "it": "Il comprensorio di La Plagne è aperto da questo sabato 12 dicembre, insieme al collegamento Paradiski. Il sabato uno skipass giornaliero a prezzo unico di 44 €, la domenica fuori dalle vacanze scolastiche 55 €."
+      },
+      "body": {
+        "fr": "Le grand jour est arrivé : le domaine skiable de La Plagne ouvre ce samedi 12 décembre 2026, pour une saison prévue jusqu'au 24 avril 2027. La liaison Paradiski avec Les Arcs et Peisey-Vallandry ouvre le même jour et fonctionne jusqu'au 17 avril 2027.\n\nPour les week-ends, la station propose deux formules à prix unique, quel que soit l'âge, valables sur le domaine de La Plagne. Avec « Samedi Je Skie », la journée coûte 44 € chaque samedi de la saison. Avec « Dimanche Malin », elle coûte 55 € chaque dimanche, hors vacances scolaires de Noël et d'hiver.\n\nCes deux offres s'achètent uniquement en ligne, au plus tard à minuit la veille, et ne sont ni annulables ni remboursables. Pratique pour un samedi d'arrivée au studio : réservez votre forfait la veille et soyez sur les pistes dès le lendemain matin.",
+        "en": "The big day has come: the La Plagne ski area opens this Saturday 12 December 2026, for a season planned until 24 April 2027. The Paradiski link with Les Arcs and Peisey-Vallandry opens the same day and runs until 17 April 2027.\n\nFor weekends, the resort offers two single-price passes, whatever your age, valid on the La Plagne ski area. With 'Samedi Je Skie', a day costs €44 every Saturday of the season. With 'Dimanche Malin', it costs €55 every Sunday, except during the Christmas and winter school holidays.\n\nBoth offers are sold online only, no later than midnight the day before, and cannot be cancelled or refunded. Handy for a Saturday arrival at the studio: book your pass the day before and be on the slopes the next morning.",
+        "de": "Der große Tag ist da: Das Skigebiet La Plagne öffnet an diesem Samstag, 12. Dezember 2026, für eine Saison, die bis zum 24. April 2027 geplant ist. Die Paradiski-Verbindung mit Les Arcs und Peisey-Vallandry öffnet am selben Tag und läuft bis zum 17. April 2027.\n\nFür das Wochenende bietet die Station zwei Pässe zum Einheitspreis an, unabhängig vom Alter, gültig im Skigebiet La Plagne. Mit „Samedi Je Skie“ kostet der Tag jeden Samstag der Saison 44 €. Mit „Dimanche Malin“ kostet er jeden Sonntag 55 €, außer in den Weihnachts- und Winterschulferien.\n\nBeide Angebote sind nur online erhältlich, spätestens bis Mitternacht am Vortag, und können weder storniert noch erstattet werden. Praktisch bei einer Anreise am Samstag ins Studio: Buchen Sie den Pass am Vortag und stehen Sie am nächsten Morgen auf der Piste.",
+        "nl": "De grote dag is aangebroken: het skigebied van La Plagne opent deze zaterdag 12 december 2026, voor een seizoen dat tot 24 april 2027 gepland is. De Paradiski-verbinding met Les Arcs en Peisey-Vallandry gaat dezelfde dag open en loopt tot 17 april 2027.\n\nVoor de weekends biedt het station twee passen tegen één prijs, ongeacht de leeftijd, geldig in het skigebied van La Plagne. Met 'Samedi Je Skie' kost een dag 44 € op elke zaterdag van het seizoen. Met 'Dimanche Malin' kost hij 55 € op elke zondag, behalve tijdens de kerst- en wintervakanties.\n\nBeide aanbiedingen zijn alleen online te koop, uiterlijk om middernacht de dag ervoor, en kunnen niet geannuleerd of terugbetaald worden. Handig bij een aankomst op zaterdag in de studio: boek uw pas de dag ervoor en sta de volgende ochtend op de pistes.",
+        "it": "Il grande giorno è arrivato: il comprensorio sciistico di La Plagne apre questo sabato 12 dicembre 2026, per una stagione prevista fino al 24 aprile 2027. Il collegamento Paradiski con Les Arcs e Peisey-Vallandry apre lo stesso giorno e funziona fino al 17 aprile 2027.\n\nPer i fine settimana la stazione propone due skipass a prezzo unico, qualunque sia l'età, validi sul comprensorio di La Plagne. Con «Samedi Je Skie» la giornata costa 44 € ogni sabato della stagione. Con «Dimanche Malin» costa 55 € ogni domenica, escluse le vacanze scolastiche di Natale e d'inverno.\n\nEntrambe le offerte si acquistano solo online, entro la mezzanotte del giorno prima, e non sono né annullabili né rimborsabili. Comodo per un arrivo di sabato allo studio: prenotate lo skipass il giorno prima e siate sulle piste la mattina dopo."
+      },
+      "source": "La Plagne (skipass-laplagne.com)",
+      "url": "https://www.skipass-laplagne.com/en/1day-passes"
+    },
     {
       "id": "evenements-hiver-2026-27",
       "date": "2026-12-08",
