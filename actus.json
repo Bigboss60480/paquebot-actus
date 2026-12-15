@@ -1,22 +1,56 @@
 {
-  "updated": "2026-12-13T07:38:54.000Z",
+  "updated": "2026-12-15T07:38:16.000Z",
   "histoire": {
     "titre": {
-      "fr": "Des appartements pensés au mètre près",
-      "en": "Apartments designed down to the last metre",
-      "de": "Wohnungen, auf den Meter genau geplant",
-      "nl": "Appartementen tot op de meter uitgedacht",
-      "it": "Appartamenti pensati al metro"
+      "fr": "Pourquoi le Paquebot ondule",
+      "en": "Why the Paquebot zigzags",
+      "de": "Warum der Paquebot abknickt",
+      "nl": "Waarom de Paquebot een knik maakt",
+      "it": "Perché il Paquebot cambia direzione"
     },
     "texte": {
-      "fr": "À sa conception, le Paquebot des Neiges devait loger beaucoup de monde sur peu de terrain : la notice du ministère de la Culture recense à l'origine 1 148 lits en appartements, en plus de deux hôtels. L'appartement type, prévu pour 4 à 5 personnes, mesurait en moyenne 38,70 m². D'où ces studios astucieux, où chaque rangement compte et où l'on vit tourné vers les pistes.",
-      "en": "When it was designed, the Paquebot des Neiges had to house many people on little land: the French Ministry of Culture's record lists 1,148 beds in apartments originally, in addition to two hotels. The typical apartment, intended for 4 to 5 people, averaged 38.70 m². Hence these clever studios, where every storage space counts and life is turned towards the slopes.",
-      "de": "Bei seiner Planung sollte der Paquebot des Neiges viele Menschen auf wenig Fläche unterbringen: Die Notiz des französischen Kulturministeriums verzeichnet ursprünglich 1.148 Betten in Wohnungen, zusätzlich zu zwei Hotels. Die typische Wohnung für 4 bis 5 Personen maß im Durchschnitt 38,70 m². Daher diese durchdachten Studios, in denen jeder Stauraum zählt und man zur Piste hin lebt.",
-      "nl": "Bij het ontwerp moest de Paquebot des Neiges veel mensen huisvesten op weinig grond: de fiche van het Franse ministerie van Cultuur vermeldt oorspronkelijk 1.148 bedden in appartementen, naast twee hotels. Het typische appartement, bedoeld voor 4 tot 5 personen, mat gemiddeld 38,70 m². Vandaar deze slimme studio's, waar elke opbergruimte telt en waar je leeft met het gezicht naar de pistes.",
-      "it": "Al momento della progettazione, il Paquebot des Neiges doveva ospitare molte persone su poco terreno: la scheda del ministero della Cultura francese registra in origine 1.148 posti letto in appartamenti, oltre a due hotel. L'appartamento tipo, previsto per 4-5 persone, misurava in media 38,70 m². Da qui questi monolocali ingegnosi, dove ogni spazio conta e si vive rivolti verso le piste."
+      "fr": "Le Paquebot des Neiges n'est pas une barre rectiligne : long d'environ 200 m, il change deux fois d'orientation, en sens opposés, pour épouser la pente. La notice du ministère de la Culture décrit un volume à trois crêtes, tourné à la fois vers le nord-est et le sud-ouest. C'est ce profil brisé qui lui donne, vu des pistes, sa silhouette de navire.",
+      "en": "The Paquebot des Neiges is not a straight block: about 200 m long, it changes direction twice, in opposite ways, to follow the slope. The French Ministry of Culture's record describes a three-ridged volume facing both north-east and south-west. This broken profile is what gives it, seen from the slopes, its ship-like silhouette.",
+      "de": "Der Paquebot des Neiges ist kein gerader Riegel: Rund 200 m lang, ändert er zweimal in entgegengesetzter Richtung seine Ausrichtung, um dem Hang zu folgen. Die Notiz des französischen Kulturministeriums beschreibt einen Baukörper mit drei Firsten, der zugleich nach Nordosten und Südwesten ausgerichtet ist. Dieses gebrochene Profil verleiht ihm, von der Piste aus gesehen, seine Schiffssilhouette.",
+      "nl": "De Paquebot des Neiges is geen rechte blok: het gebouw is ongeveer 200 m lang en verandert twee keer van richting, in tegengestelde zin, om de helling te volgen. De fiche van het Franse ministerie van Cultuur beschrijft een volume met drie kammen, tegelijk gericht op het noordoosten en het zuidwesten. Dat gebroken profiel geeft het, vanaf de pistes gezien, zijn silhouet van een schip.",
+      "it": "Il Paquebot des Neiges non è un blocco rettilineo: lungo circa 200 m, cambia due volte orientamento, in direzioni opposte, per seguire il pendio. La scheda del ministero della Cultura francese descrive un volume a tre creste, rivolto sia a nord-est sia a sud-ovest. È questo profilo spezzato a dargli, visto dalle piste, la sua sagoma di nave."
     }
   },
   "items": [
+    {
+      "id": "enneigement-avant-noel-2026",
+      "date": "2026-12-15",
+      "cat": {
+        "fr": "Saison",
+        "en": "Season",
+        "de": "Saison",
+        "nl": "Seizoen",
+        "it": "Stagione"
+      },
+      "title": {
+        "fr": "Avant Noël, La Plagne parmi les stations les mieux enneigées",
+        "en": "Before Christmas, La Plagne among the best-snowed resorts",
+        "de": "Vor Weihnachten gehört La Plagne zu den schneesichersten Stationen",
+        "nl": "Voor Kerstmis bij de skistations met de meeste sneeuw: La Plagne",
+        "it": "Prima di Natale La Plagne tra le stazioni più innevate"
+      },
+      "summary": {
+        "fr": "Avec environ 1,30 m de neige en altitude début décembre, La Plagne figurait en tête des relevés nationaux à l'approche des vacances. Le bas des pistes reste plus maigre.",
+        "en": "With around 1.30 m of snow at altitude in early December, La Plagne topped the national readings as the holidays approach. Cover at the bottom of the slopes is still thinner.",
+        "de": "Mit rund 1,30 m Schnee in der Höhe Anfang Dezember lag La Plagne vor den Ferien an der Spitze der landesweiten Messungen. Unten an den Pisten ist die Schneedecke noch dünner.",
+        "nl": "Met ongeveer 1,30 m sneeuw op hoogte begin december stond La Plagne bovenaan de nationale metingen in aanloop naar de vakantie. Onderaan de pistes is de laag nog dunner.",
+        "it": "Con circa 1,30 m di neve in quota a inizio dicembre, La Plagne era in testa alle rilevazioni nazionali in vista delle vacanze. In fondo alle piste lo strato è ancora più sottile."
+      },
+      "body": {
+        "fr": "Bonne nouvelle pour les vacances de Noël : selon les relevés du réseau Nivose du 9 décembre, La Plagne arrivait en tête des stations françaises, avec environ 1,32 m de neige vers 3 000 m d'altitude. Le bulletin de la station du 10 décembre faisait état d'environ 1,34 m en haut des pistes.\n\nLe tableau est plus contrasté en bas du domaine, où l'on mesurait une vingtaine de centimètres seulement, et un redoux était annoncé : la qualité de la neige sur les secteurs les plus bas dépendra de la météo des prochains jours.\n\nPour les vacanciers du studio, Aime 2000 a l'avantage de l'altitude, avec un départ skis aux pieds. Consultez le bulletin du jour et l'application Paradiski Yuge pour connaître les pistes ouvertes avant de partir.",
+        "en": "Good news for the Christmas holidays: according to readings from the Nivose network on 9 December, La Plagne topped the French resorts, with around 1.32 m of snow at about 3,000 m. The resort's bulletin of 10 December reported around 1.34 m at the top of the slopes.\n\nThe picture is more mixed lower down, where only about twenty centimetres were measured, and milder weather was forecast: snow quality on the lowest sectors will depend on the weather in the coming days.\n\nFor guests at the studio, Aime 2000 has the advantage of altitude, with ski-in ski-out access. Check the daily bulletin and the Paradiski Yuge app to see which slopes are open before heading out.",
+        "de": "Eine gute Nachricht für die Weihnachtsferien: Laut den Messungen des Nivose-Netzes vom 9. Dezember lag La Plagne an der Spitze der französischen Skistationen, mit rund 1,32 m Schnee auf etwa 3.000 m Höhe. Der Bericht der Station vom 10. Dezember meldete rund 1,34 m oben an den Pisten.\n\nUnten im Skigebiet ist das Bild gemischter, dort wurden nur etwa zwanzig Zentimeter gemessen, und mildere Temperaturen waren angekündigt: Die Schneequalität in den tiefsten Bereichen hängt vom Wetter der nächsten Tage ab.\n\nFür Gäste des Studios hat Aime 2000 den Vorteil der Höhe, mit Skizugang direkt ab dem Gebäude. Prüfen Sie vor dem Losgehen den Tagesbericht und die App Paradiski Yuge, um zu sehen, welche Pisten geöffnet sind.",
+        "nl": "Goed nieuws voor de kerstvakantie: volgens de metingen van het Nivose-netwerk van 9 december stond La Plagne bovenaan de Franse skistations, met ongeveer 1,32 m sneeuw op zo'n 3.000 m hoogte. Het bulletin van het station van 10 december meldde ongeveer 1,34 m bovenaan de pistes.\n\nOnderaan het skigebied is het beeld wisselender: daar werd slechts een twintigtal centimeter gemeten, en er werd zachter weer verwacht. De sneeuwkwaliteit op de laagste delen hangt af van het weer de komende dagen.\n\nVoor gasten van de studio heeft Aime 2000 het voordeel van de hoogte, met skiën vanaf de deur. Bekijk voor vertrek het dagbulletin en de app Paradiski Yuge om te zien welke pistes open zijn.",
+        "it": "Buone notizie per le vacanze di Natale: secondo le rilevazioni della rete Nivose del 9 dicembre, La Plagne era in testa alle stazioni francesi, con circa 1,32 m di neve verso i 3.000 m di quota. Il bollettino della stazione del 10 dicembre indicava circa 1,34 m in cima alle piste.\n\nIl quadro è più contrastato in basso, dove si misuravano solo una ventina di centimetri, ed era previsto un rialzo delle temperature: la qualità della neve nei settori più bassi dipenderà dal meteo dei prossimi giorni.\n\nPer gli ospiti dello studio, Aime 2000 ha il vantaggio della quota, con partenza sci ai piedi. Prima di uscire consultate il bollettino del giorno e l'app Paradiski Yuge per conoscere le piste aperte."
+      },
+      "source": "CNews (relevés Nivose, La Chaîne Météo) ; Skipass (bulletin du 10/12)",
+      "url": "https://www.cnews.fr/lifestyle/2026-12-10/neige-voici-les-4-stations-de-ski-francaises-les-mieux-enneigees-lapproche-des"
+    },
     {
       "id": "ouverture-12-decembre-forfaits-samedi-dimanche",
       "date": "2026-12-12",
