@@ -1,22 +1,56 @@
 {
-  "updated": "2026-12-21T07:38:24.000Z",
+  "updated": "2026-12-22T07:38:16.000Z",
   "histoire": {
     "titre": {
-      "fr": "Une station née pour sauver la vallée",
-      "en": "A resort born to save the valley",
-      "de": "Eine Station, geboren, um das Tal zu retten",
-      "nl": "Een skistation geboren om het dal te redden",
-      "it": "Una stazione nata per salvare la valle"
+      "fr": "Des stations intégrées aux villages-stations",
+      "en": "From integrated resorts to village resorts",
+      "de": "Von integrierten Stationen zu Dorfstationen",
+      "nl": "Van geïntegreerde skistations naar dorpsstations",
+      "it": "Dalle stazioni integrate ai villaggi-stazione"
     },
     "texte": {
-      "fr": "Selon le ministère de la Culture, La Plagne est née dans les années 1960 d'une urgence : la fermeture des mines de fer, la transformation de l'agriculture et l'exode rural menaçaient la vallée d'Aime. Le maire, le docteur Pierre Borrione, réunit alors les communes voisines autour des sports d'hiver. Plagne Centre en devient le prototype : galeries couvertes et chauffées, skieurs et voitures séparés, et un domaine skiable disposé en étoile, un modèle repris ensuite à Aime 2000.",
-      "en": "According to the French Ministry of Culture, La Plagne was born in the 1960s out of necessity: the closure of the iron mines, changes in farming and rural depopulation were threatening the Aime valley. The mayor, Doctor Pierre Borrione, then brought the neighbouring municipalities together around winter sports. Plagne Centre became the prototype: covered, heated galleries, skiers and cars kept apart, and a ski area laid out in a star, a model later used again at Aime 2000.",
-      "de": "Laut dem französischen Kulturministerium entstand La Plagne in den 1960er-Jahren aus einer Notlage: Die Schließung der Eisenerzminen, der Wandel der Landwirtschaft und die Landflucht bedrohten das Tal von Aime. Der Bürgermeister, der Arzt Pierre Borrione, brachte daraufhin die Nachbargemeinden rund um den Wintersport zusammen. Plagne Centre wurde zum Prototyp: überdachte und beheizte Galerien, getrennte Wege für Skifahrer und Autos und ein sternförmig angelegtes Skigebiet, ein Modell, das später in Aime 2000 übernommen wurde.",
-      "nl": "Volgens het Franse ministerie van Cultuur ontstond La Plagne in de jaren 1960 uit noodzaak: de sluiting van de ijzermijnen, de veranderingen in de landbouw en de ontvolking van het platteland bedreigden het dal van Aime. De burgemeester, dokter Pierre Borrione, bracht toen de buurgemeenten samen rond de wintersport. Plagne Centre werd het prototype: overdekte en verwarmde galerijen, skiërs en auto's gescheiden en een stervormig skigebied, een model dat later in Aime 2000 werd overgenomen.",
-      "it": "Secondo il ministero della Cultura francese, La Plagne nacque negli anni 1960 da un'urgenza: la chiusura delle miniere di ferro, la trasformazione dell'agricoltura e lo spopolamento minacciavano la valle di Aime. Il sindaco, il dottor Pierre Borrione, riunì allora i comuni vicini attorno agli sport invernali. Plagne Centre ne divenne il prototipo: gallerie coperte e riscaldate, sciatori e auto separati e un comprensorio disposto a stella, un modello ripreso poi ad Aime 2000."
+      "fr": "La Plagne raconte à elle seule une page de l'histoire des stations de ski. Ses premiers sites, Plagne Centre, Aime 2000 et Plagne Bellecôte, suivent le modèle de la station intégrée, avec ses grands ensembles reliés par des galeries. Selon le ministère de la Culture, les constructions postérieures à 1975 adoptent un autre style, celui du « village-station ».",
+      "en": "La Plagne alone tells a whole chapter in the history of ski resorts. Its first sites, Plagne Centre, Aime 2000 and Plagne Bellecôte, follow the integrated-resort model, with large complexes linked by galleries. According to the French Ministry of Culture, buildings from after 1975 adopt another style, the 'village resort'.",
+      "de": "La Plagne allein erzählt ein ganzes Kapitel der Geschichte der Skistationen. Ihre ersten Orte, Plagne Centre, Aime 2000 und Plagne Bellecôte, folgen dem Modell der integrierten Station mit großen, durch Galerien verbundenen Komplexen. Laut dem französischen Kulturministerium übernehmen die Bauten nach 1975 einen anderen Stil, den des „Dorfstation“.",
+      "nl": "La Plagne vertelt op zich al een heel hoofdstuk uit de geschiedenis van de skistations. De eerste sites, Plagne Centre, Aime 2000 en Plagne Bellecôte, volgen het model van het geïntegreerde skistation, met grote complexen verbonden door galerijen. Volgens het Franse ministerie van Cultuur kiezen de gebouwen van na 1975 voor een andere stijl, die van het 'dorpsstation'.",
+      "it": "La Plagne da sola racconta un intero capitolo della storia delle stazioni sciistiche. I suoi primi siti, Plagne Centre, Aime 2000 e Plagne Bellecôte, seguono il modello della stazione integrata, con grandi complessi collegati da gallerie. Secondo il ministero della Cultura francese, le costruzioni successive al 1975 adottano un altro stile, quello del «villaggio-stazione»."
     }
   },
   "items": [
+    {
+      "id": "nuit-du-pompon-rouge-31-decembre-2026",
+      "date": "2026-12-22",
+      "cat": {
+        "fr": "Saison",
+        "en": "Season",
+        "de": "Saison",
+        "nl": "Seizoen",
+        "it": "Stagione"
+      },
+      "title": {
+        "fr": "Nuit du Pompon Rouge : le programme du 31 décembre à Plagne Bellecôte",
+        "en": "Nuit du Pompon Rouge: the 31 December programme at Plagne Bellecôte",
+        "de": "Nuit du Pompon Rouge: das Programm am 31. Dezember in Plagne Bellecôte",
+        "nl": "Nuit du Pompon Rouge: het programma van 31 december in Plagne Bellecôte",
+        "it": "Nuit du Pompon Rouge: il programma del 31 dicembre a Plagne Bellecôte"
+      },
+      "summary": {
+        "fr": "Le soir du 31 décembre, La Plagne fête 2027 en plein air à Plagne Bellecôte, de 22h30 à 1h30, avec DJ et feu d'artifice à minuit. Les navettes interstations circulent jusqu'à 2h30.",
+        "en": "On the evening of 31 December, La Plagne celebrates 2027 in the open air at Plagne Bellecôte, from 10.30pm to 1.30am, with DJs and fireworks at midnight. Inter-resort shuttles run until 2.30am.",
+        "de": "Am Abend des 31. Dezember feiert La Plagne das Jahr 2027 unter freiem Himmel in Plagne Bellecôte, von 22.30 bis 1.30 Uhr, mit DJs und Feuerwerk um Mitternacht. Die Shuttlebusse zwischen den Orten fahren bis 2.30 Uhr.",
+        "nl": "Op de avond van 31 december viert La Plagne 2027 in de open lucht in Plagne Bellecôte, van 22.30 tot 1.30 uur, met dj's en vuurwerk om middernacht. De pendelbussen tussen de dorpen rijden tot 2.30 uur.",
+        "it": "La sera del 31 dicembre La Plagne festeggia il 2027 all'aperto a Plagne Bellecôte, dalle 22.30 all'1.30, con DJ e fuochi d'artificio a mezzanotte. Le navette tra le località circolano fino alle 2.30."
+      },
+      "body": {
+        "fr": "Pour passer en 2027, La Plagne donne rendez-vous sur le front de neige de Plagne Bellecôte pour la Nuit du Pompon Rouge, le jeudi 31 décembre de 22h30 à 1h30. Au programme : une scène musicale en plein air, des jeux de lumière et des animations pyrotechniques.\n\nLe DJ Tommy Menger ouvre la soirée de 22h30 à minuit. À minuit, un feu d'artifice salue le passage à la nouvelle année, puis le DJ Matt Jamison prend le relais jusqu'à 1h30.\n\nPour rentrer sans voiture, les navettes interstations sont prolongées jusqu'à 2h30 le 1er janvier : pratique pour revenir à Aime 2000 après la fête. Une navette payante (10 € par personne) relie aussi la gare routière d'Aime à la soirée. Habillez-vous chaudement, et vérifiez les horaires auprès de l'office de tourisme avant de partir.",
+        "en": "To ring in 2027, La Plagne invites everyone to the Plagne Bellecôte snow front for the Nuit du Pompon Rouge, on Thursday 31 December from 10.30pm to 1.30am. On the programme: an open-air music stage, light shows and pyrotechnics.\n\nDJ Tommy Menger opens the evening from 10.30pm to midnight. At midnight, fireworks mark the new year, then DJ Matt Jamison takes over until 1.30am.\n\nTo get home without a car, the inter-resort shuttles are extended until 2.30am on 1 January: handy for getting back to Aime 2000 after the party. A paid shuttle (€10 per person) also links the Aime bus station to the event. Dress warmly, and check times with the tourist office before setting off.",
+        "de": "Zum Jahreswechsel 2027 lädt La Plagne auf den Schneeplatz von Plagne Bellecôte zur Nuit du Pompon Rouge ein, am Donnerstag, 31. Dezember, von 22.30 bis 1.30 Uhr. Auf dem Programm: eine Open-Air-Musikbühne, Lichtspiele und Pyrotechnik.\n\nDJ Tommy Menger eröffnet den Abend von 22.30 Uhr bis Mitternacht. Um Mitternacht begrüßt ein Feuerwerk das neue Jahr, danach übernimmt DJ Matt Jamison bis 1.30 Uhr.\n\nUm ohne Auto heimzukommen, fahren die Shuttlebusse zwischen den Orten am 1. Januar bis 2.30 Uhr: praktisch für die Rückkehr nach Aime 2000 nach der Feier. Ein kostenpflichtiger Shuttle (10 € pro Person) verbindet außerdem den Busbahnhof von Aime mit der Veranstaltung. Ziehen Sie sich warm an und prüfen Sie die Zeiten vor der Abfahrt beim Tourismusbüro.",
+        "nl": "Om 2027 in te luiden nodigt La Plagne iedereen uit op het sneeuwfront van Plagne Bellecôte voor de Nuit du Pompon Rouge, op donderdag 31 december van 22.30 tot 1.30 uur. Op het programma: een muziekpodium in de open lucht, lichtspel en vuurwerkanimaties.\n\nDj Tommy Menger opent de avond van 22.30 uur tot middernacht. Om middernacht verwelkomt vuurwerk het nieuwe jaar, daarna neemt dj Matt Jamison het over tot 1.30 uur.\n\nOm zonder auto terug te keren, rijden de pendelbussen tussen de dorpen op 1 januari tot 2.30 uur: handig om na het feest terug te gaan naar Aime 2000. Een betalende pendelbus (10 € per persoon) verbindt ook het busstation van Aime met het feest. Kleed u warm aan en controleer de tijden bij het toeristenbureau voor vertrek.",
+        "it": "Per salutare il 2027, La Plagne dà appuntamento sul fronte neve di Plagne Bellecôte per la Nuit du Pompon Rouge, giovedì 31 dicembre dalle 22.30 all'1.30. In programma: un palco musicale all'aperto, giochi di luce e animazioni pirotecniche.\n\nIl DJ Tommy Menger apre la serata dalle 22.30 a mezzanotte. A mezzanotte un fuoco d'artificio saluta il nuovo anno, poi il DJ Matt Jamison prende il testimone fino all'1.30.\n\nPer rientrare senz'auto, le navette tra le località sono prolungate fino alle 2.30 del 1° gennaio: comodo per tornare ad Aime 2000 dopo la festa. Una navetta a pagamento (10 € a persona) collega inoltre la stazione degli autobus di Aime alla serata. Vestitevi bene e verificate gli orari presso l'ufficio del turismo prima di partire."
+      },
+      "source": "La Plagne Tourisme",
+      "url": "https://www.la-plagne.com/vos-rendez-vous-a-la-plagne/rendez-vous/la-nuit-du-pompon-rouge"
+    },
     {
       "id": "vacances-noel-2026-route-et-neige",
       "date": "2026-12-19",
