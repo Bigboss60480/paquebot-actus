@@ -1,22 +1,56 @@
 {
-  "updated": "2026-12-22T07:38:16.000Z",
+  "updated": "2026-12-23T07:38:35.000Z",
   "histoire": {
     "titre": {
-      "fr": "Des stations intégrées aux villages-stations",
-      "en": "From integrated resorts to village resorts",
-      "de": "Von integrierten Stationen zu Dorfstationen",
-      "nl": "Van geïntegreerde skistations naar dorpsstations",
-      "it": "Dalle stazioni integrate ai villaggi-stazione"
+      "fr": "10 000 hectares de montagne",
+      "en": "10,000 hectares of mountain",
+      "de": "10.000 Hektar Berg",
+      "nl": "10.000 hectare berg",
+      "it": "10.000 ettari di montagna"
     },
     "texte": {
-      "fr": "La Plagne raconte à elle seule une page de l'histoire des stations de ski. Ses premiers sites, Plagne Centre, Aime 2000 et Plagne Bellecôte, suivent le modèle de la station intégrée, avec ses grands ensembles reliés par des galeries. Selon le ministère de la Culture, les constructions postérieures à 1975 adoptent un autre style, celui du « village-station ».",
-      "en": "La Plagne alone tells a whole chapter in the history of ski resorts. Its first sites, Plagne Centre, Aime 2000 and Plagne Bellecôte, follow the integrated-resort model, with large complexes linked by galleries. According to the French Ministry of Culture, buildings from after 1975 adopt another style, the 'village resort'.",
-      "de": "La Plagne allein erzählt ein ganzes Kapitel der Geschichte der Skistationen. Ihre ersten Orte, Plagne Centre, Aime 2000 und Plagne Bellecôte, folgen dem Modell der integrierten Station mit großen, durch Galerien verbundenen Komplexen. Laut dem französischen Kulturministerium übernehmen die Bauten nach 1975 einen anderen Stil, den des „Dorfstation“.",
-      "nl": "La Plagne vertelt op zich al een heel hoofdstuk uit de geschiedenis van de skistations. De eerste sites, Plagne Centre, Aime 2000 en Plagne Bellecôte, volgen het model van het geïntegreerde skistation, met grote complexen verbonden door galerijen. Volgens het Franse ministerie van Cultuur kiezen de gebouwen van na 1975 voor een andere stijl, die van het 'dorpsstation'.",
-      "it": "La Plagne da sola racconta un intero capitolo della storia delle stazioni sciistiche. I suoi primi siti, Plagne Centre, Aime 2000 e Plagne Bellecôte, seguono il modello della stazione integrata, con grandi complessi collegati da gallerie. Secondo il ministero della Cultura francese, le costruzioni successive al 1975 adottano un altro stile, quello del «villaggio-stazione»."
+      "fr": "Selon le ministère de la Culture, l'aménagement de la Grande Plagne s'étend sur environ 10 000 hectares. Au cœur de ce territoire, Plagne Centre, la première station, comptait à elle seule quelque 6 000 lits, reliés par des galeries couvertes et chauffées. Aime 2000 et son Paquebot des Neiges ont ensuite repris ce modèle un peu plus haut sur la montagne.",
+      "en": "According to the French Ministry of Culture, the development of Grande Plagne covers around 10,000 hectares. At the heart of this territory, Plagne Centre, the first resort, alone had some 6,000 beds, linked by covered and heated galleries. Aime 2000 and its Paquebot des Neiges later took up this model a little higher up the mountain.",
+      "de": "Laut dem französischen Kulturministerium erstreckt sich die Erschließung der Grande Plagne über rund 10.000 Hektar. Im Herzen dieses Gebiets zählte Plagne Centre, die erste Station, allein etwa 6.000 Betten, verbunden durch überdachte und beheizte Galerien. Aime 2000 und sein Paquebot des Neiges übernahmen dieses Modell später etwas weiter oben am Berg.",
+      "nl": "Volgens het Franse ministerie van Cultuur beslaat de ontwikkeling van de Grande Plagne ongeveer 10.000 hectare. In het hart van dit gebied telde Plagne Centre, het eerste station, alleen al zo'n 6.000 bedden, verbonden door overdekte en verwarmde galerijen. Aime 2000 en zijn Paquebot des Neiges namen dit model later iets hoger op de berg over.",
+      "it": "Secondo il ministero della Cultura francese, lo sviluppo della Grande Plagne si estende su circa 10.000 ettari. Nel cuore di questo territorio, Plagne Centre, la prima stazione, contava da sola circa 6.000 posti letto, collegati da gallerie coperte e riscaldate. Aime 2000 e il suo Paquebot des Neiges hanno poi ripreso questo modello un po' più in alto sulla montagna."
     }
   },
   "items": [
+    {
+      "id": "route-week-end-26-27-decembre-2026",
+      "date": "2026-12-23",
+      "cat": {
+        "fr": "Accès",
+        "en": "Access",
+        "de": "Anreise",
+        "nl": "Bereikbaarheid",
+        "it": "Accesso"
+      },
+      "title": {
+        "fr": "Week-end des 26 et 27 décembre : les créneaux à éviter sur la route",
+        "en": "Weekend of 26 and 27 December: the times to avoid on the road",
+        "de": "Wochenende 26. und 27. Dezember: die Zeiten, die man auf der Straße meiden sollte",
+        "nl": "Weekend van 26 en 27 december: de tijden om te vermijden op de weg",
+        "it": "Fine settimana del 26 e 27 dicembre: le fasce orarie da evitare in strada"
+      },
+      "summary": {
+        "fr": "Pour le changement de semaine, Bison Futé classe le samedi 26 et le dimanche 27 décembre en orange en Auvergne-Rhône-Alpes et conseille d'éviter l'A43 entre Lyon et Chambéry une grande partie de la journée.",
+        "en": "For the changeover weekend, Bison Futé rates Saturday 26 and Sunday 27 December orange in Auvergne-Rhône-Alpes and advises avoiding the A43 between Lyon and Chambéry for much of the day.",
+        "de": "Für das Wechselwochenende stuft Bison Futé Samstag, 26., und Sonntag, 27. Dezember, in Auvergne-Rhône-Alpes orange ein und rät, die A43 zwischen Lyon und Chambéry einen Großteil des Tages zu meiden.",
+        "nl": "Voor het wisselweekend schaalt Bison Futé zaterdag 26 en zondag 27 december in Auvergne-Rhône-Alpes oranje in en raadt aan de A43 tussen Lyon en Chambéry een groot deel van de dag te vermijden.",
+        "it": "Per il fine settimana di cambio, Bison Futé classifica sabato 26 e domenica 27 dicembre arancione in Auvergne-Rhône-Alpes e consiglia di evitare l'A43 tra Lione e Chambéry per gran parte della giornata."
+      },
+      "body": {
+        "fr": "Le week-end des 26 et 27 décembre, beaucoup de vacanciers arrivent ou repartent des stations. Selon les prévisions de Bison Futé, le samedi 26 est classé vert au niveau national mais orange en Auvergne-Rhône-Alpes, dans le sens des départs comme dans celui des retours. Le dimanche 27 est lui aussi orange dans la région, dans les deux sens.\n\nPour monter vers les Alpes, Bison Futé conseille d'éviter l'A43 entre Lyon et Chambéry de 10h à 20h le samedi 26, et de 11h à 20h le dimanche 27. Dans l'autre sens, l'A43 entre Chambéry et Lyon est à éviter le samedi de 10h à 16h. Le contournement Est de Lyon (A46 et RN346) et l'A40 entre Mâcon et Passy seront aussi chargés le samedi.\n\nSi vous arrivez au studio ce week-end, partir tôt le matin permet souvent d'éviter le plus gros du trafic. Pensez aussi à vérifier la météo et l'état des routes de montagne, et à avoir l'équipement hivernal adapté pour la montée vers la station.",
+        "en": "On the weekend of 26 and 27 December, many holidaymakers arrive at or leave the resorts. According to Bison Futé's forecasts, Saturday 26 is rated green nationally but orange in Auvergne-Rhône-Alpes, both for departures and returns. Sunday 27 is also orange in the region, in both directions.\n\nTo drive up to the Alps, Bison Futé advises avoiding the A43 between Lyon and Chambéry from 10am to 8pm on Saturday 26, and from 11am to 8pm on Sunday 27. In the other direction, the A43 between Chambéry and Lyon is best avoided on Saturday from 10am to 4pm. The eastern Lyon bypass (A46 and RN346) and the A40 between Mâcon and Passy will also be busy on Saturday.\n\nIf you are arriving at the studio this weekend, leaving early in the morning often avoids the worst of the traffic. Also check the weather and mountain road conditions, and carry suitable winter equipment for the drive up to the resort.",
+        "de": "Am Wochenende des 26. und 27. Dezember reisen viele Urlauber in die Stationen an oder ab. Laut den Prognosen von Bison Futé ist Samstag, der 26., landesweit grün, in Auvergne-Rhône-Alpes aber orange eingestuft, sowohl für die Hin- als auch für die Rückreise. Auch Sonntag, der 27., ist in der Region in beide Richtungen orange.\n\nFür die Fahrt in die Alpen rät Bison Futé, die A43 zwischen Lyon und Chambéry am Samstag, 26., von 10 bis 20 Uhr und am Sonntag, 27., von 11 bis 20 Uhr zu meiden. In der Gegenrichtung sollte man die A43 zwischen Chambéry und Lyon am Samstag von 10 bis 16 Uhr meiden. Die Ostumgehung von Lyon (A46 und RN346) und die A40 zwischen Mâcon und Passy werden am Samstag ebenfalls stark befahren sein.\n\nWenn Sie an diesem Wochenende im Studio ankommen, hilft eine Abfahrt am frühen Morgen oft, dem stärksten Verkehr auszuweichen. Prüfen Sie auch das Wetter und den Zustand der Bergstraßen und führen Sie für die Auffahrt zur Station eine geeignete Winterausrüstung mit.",
+        "nl": "In het weekend van 26 en 27 december komen veel vakantiegangers aan in de skistations of vertrekken ze. Volgens de voorspellingen van Bison Futé is zaterdag 26 landelijk groen maar oranje in Auvergne-Rhône-Alpes, zowel voor vertrek als terugkeer. Ook zondag 27 is in de regio in beide richtingen oranje.\n\nOm naar de Alpen te rijden raadt Bison Futé aan de A43 tussen Lyon en Chambéry te vermijden op zaterdag 26 van 10 tot 20 uur en op zondag 27 van 11 tot 20 uur. In de andere richting vermijdt u de A43 tussen Chambéry en Lyon op zaterdag beter van 10 tot 16 uur. De oostelijke ring van Lyon (A46 en RN346) en de A40 tussen Mâcon en Passy zullen op zaterdag ook druk zijn.\n\nKomt u dit weekend aan in de studio, dan helpt vroeg in de ochtend vertrekken vaak om het ergste verkeer te ontlopen. Controleer ook het weer en de toestand van de bergwegen en neem geschikte winteruitrusting mee voor de klim naar het skistation.",
+        "it": "Nel fine settimana del 26 e 27 dicembre molti vacanzieri arrivano nelle stazioni o ne ripartono. Secondo le previsioni di Bison Futé, sabato 26 è classificato verde a livello nazionale ma arancione in Auvergne-Rhône-Alpes, sia in andata sia al ritorno. Anche domenica 27 è arancione nella regione, in entrambi i sensi.\n\nPer salire verso le Alpi, Bison Futé consiglia di evitare l'A43 tra Lione e Chambéry dalle 10 alle 20 di sabato 26 e dalle 11 alle 20 di domenica 27. Nel senso opposto, l'A43 tra Chambéry e Lione è da evitare sabato dalle 10 alle 16. Anche la tangenziale est di Lione (A46 e RN346) e l'A40 tra Mâcon e Passy saranno trafficate sabato.\n\nSe arrivate allo studio questo fine settimana, partire presto al mattino permette spesso di evitare il grosso del traffico. Verificate anche il meteo e lo stato delle strade di montagna e portate l'equipaggiamento invernale adatto per la salita verso la stazione."
+      },
+      "source": "Bison Futé (prévisions du 23 au 27 décembre 2026)",
+      "url": "https://www.bison-fute.gouv.fr/IMG/pdf/Previsions_du_23_au_27_decembre_2026.pdf"
+    },
     {
       "id": "nuit-du-pompon-rouge-31-decembre-2026",
       "date": "2026-12-22",
