@@ -1,22 +1,56 @@
 {
-  "updated": "2026-12-23T07:38:35.000Z",
+  "updated": "2026-12-24T07:38:57.000Z",
   "histoire": {
     "titre": {
-      "fr": "10 000 hectares de montagne",
-      "en": "10,000 hectares of mountain",
-      "de": "10.000 Hektar Berg",
-      "nl": "10.000 hectare berg",
-      "it": "10.000 ettari di montagna"
+      "fr": "Le Vanoise Express, longtemps la plus grande cabine du monde",
+      "en": "The Vanoise Express, long the world's largest cabin",
+      "de": "Der Vanoise Express, lange die größte Kabine der Welt",
+      "nl": "De Vanoise Express, lang de grootste cabine ter wereld",
+      "it": "Il Vanoise Express, a lungo la cabina più grande del mondo"
     },
     "texte": {
-      "fr": "Selon le ministère de la Culture, l'aménagement de la Grande Plagne s'étend sur environ 10 000 hectares. Au cœur de ce territoire, Plagne Centre, la première station, comptait à elle seule quelque 6 000 lits, reliés par des galeries couvertes et chauffées. Aime 2000 et son Paquebot des Neiges ont ensuite repris ce modèle.",
-      "en": "According to the French Ministry of Culture, the development of Grande Plagne covers around 10,000 hectares. At the heart of this territory, Plagne Centre, the first resort, alone had some 6,000 beds, linked by covered and heated galleries. Aime 2000 and its Paquebot des Neiges later took up this model.",
-      "de": "Laut dem französischen Kulturministerium erstreckt sich die Erschließung der Grande Plagne über rund 10.000 Hektar. Im Herzen dieses Gebiets zählte Plagne Centre, die erste Station, allein etwa 6.000 Betten, verbunden durch überdachte und beheizte Galerien. Aime 2000 und sein Paquebot des Neiges übernahmen dieses Modell später.",
-      "nl": "Volgens het Franse ministerie van Cultuur beslaat de ontwikkeling van de Grande Plagne ongeveer 10.000 hectare. In het hart van dit gebied telde Plagne Centre, het eerste station, alleen al zo'n 6.000 bedden, verbonden door overdekte en verwarmde galerijen. Aime 2000 en zijn Paquebot des Neiges namen dit model later over.",
-      "it": "Secondo il ministero della Cultura francese, lo sviluppo della Grande Plagne si estende su circa 10.000 ettari. Nel cuore di questo territorio, Plagne Centre, la prima stazione, contava da sola circa 6.000 posti letto, collegati da gallerie coperte e riscaldate. Aime 2000 e il suo Paquebot des Neiges hanno poi ripreso questo modello."
+      "fr": "Avec ses cabines à deux étages, le Vanoise Express qui relie La Plagne aux Arcs a détenu le record de la plus grande cabine de téléphérique au monde, jusqu'en 2016, quand il a été dépassé par un téléphérique de la baie d'Ha Long, au Vietnam. Il reste présenté comme le plus gros téléphérique au monde sur un domaine skiable.",
+      "en": "With its double-decker cabins, the Vanoise Express linking La Plagne and Les Arcs held the record for the world's largest cable-car cabin until 2016, when it was overtaken by a cable car in Ha Long Bay, Vietnam. It is still described as the largest cable car in the world on a ski area.",
+      "de": "Mit seinen doppelstöckigen Kabinen hielt der Vanoise Express, der La Plagne mit Les Arcs verbindet, bis 2016 den Rekord für die größte Seilbahnkabine der Welt, bis er von einer Seilbahn in der Halong-Bucht in Vietnam übertroffen wurde. Er gilt weiterhin als größte Seilbahn der Welt in einem Skigebiet.",
+      "nl": "Met zijn dubbeldekscabines had de Vanoise Express, die La Plagne met Les Arcs verbindt, tot 2016 het record van de grootste kabelbaancabine ter wereld, toen hij werd overtroffen door een kabelbaan in de baai van Ha Long in Vietnam. Hij wordt nog altijd voorgesteld als de grootste kabelbaan ter wereld in een skigebied.",
+      "it": "Con le sue cabine a due piani, il Vanoise Express che collega La Plagne a Les Arcs ha detenuto il record della cabina di funivia più grande del mondo fino al 2016, quando è stato superato da una funivia della baia di Ha Long, in Vietnam. Resta presentato come la più grande funivia del mondo in un comprensorio sciistico."
     }
   },
   "items": [
+    {
+      "id": "noel-plagne-centre-24-decembre-2026",
+      "date": "2026-12-24",
+      "cat": {
+        "fr": "Saison",
+        "en": "Season",
+        "de": "Saison",
+        "nl": "Seizoen",
+        "it": "Stagione"
+      },
+      "title": {
+        "fr": "Réveillon à Plagne Centre : le programme de ce 24 décembre",
+        "en": "Christmas Eve in Plagne Centre: the programme for 24 December",
+        "de": "Heiligabend in Plagne Centre: das Programm am 24. Dezember",
+        "nl": "Kerstavond in Plagne Centre: het programma van 24 december",
+        "it": "Vigilia a Plagne Centre: il programma del 24 dicembre"
+      },
+      "summary": {
+        "fr": "Photos avec le Père Noël, concert de gospel et messe de Noël : Plagne Centre fête le 24 décembre, à quelques minutes du Paquebot par le Télémétro.",
+        "en": "Photos with Father Christmas, a gospel concert and Christmas Mass: Plagne Centre celebrates 24 December, a few minutes from the Paquebot by the Télémétro.",
+        "de": "Fotos mit dem Weihnachtsmann, Gospelkonzert und Christmette: Plagne Centre feiert den 24. Dezember, wenige Minuten vom Paquebot mit dem Télémétro entfernt.",
+        "nl": "Foto's met de Kerstman, een gospelconcert en de kerstmis: Plagne Centre viert 24 december, op enkele minuten van de Paquebot met de Télémétro.",
+        "it": "Foto con Babbo Natale, concerto gospel e messa di Natale: Plagne Centre festeggia il 24 dicembre, a pochi minuti dal Paquebot con il Télémétro."
+      },
+      "body": {
+        "fr": "Dans le cadre de « La Magie de Noël », organisée par l'office de tourisme de la Grande Plagne du 21 au 25 décembre, Plagne Centre propose un programme festif ce jeudi 24 décembre.\n\nDe 16h à 17h30, les enfants peuvent rencontrer le Père Noël et se faire photographier avec lui dans son chalet. À 17h, un concert de gospel réchauffe l'ambiance, avant la messe de Noël célébrée à 18h à Plagne Centre.\n\nDepuis le studio d'Aime 2000, le Télémétro vous dépose à Plagne Centre en quelques minutes, sans voiture. Les horaires pouvant évoluer, vérifiez-les auprès de l'office de tourisme avant de partir. Joyeux Noël à tous nos voyageurs.",
+        "en": "As part of 'La Magie de Noël', organised by the Grande Plagne tourist office from 21 to 25 December, Plagne Centre is offering a festive programme this Thursday 24 December.\n\nFrom 4pm to 5.30pm, children can meet Father Christmas and have their photo taken with him in his chalet. At 5pm, a gospel concert warms up the atmosphere, before Christmas Mass at 6pm in Plagne Centre.\n\nFrom the Aime 2000 studio, the Télémétro takes you to Plagne Centre in a few minutes, without a car. As times may change, check them with the tourist office before setting off. Merry Christmas to all our guests.",
+        "de": "Im Rahmen von „La Magie de Noël“, die das Tourismusbüro der Grande Plagne vom 21. bis 25. Dezember veranstaltet, bietet Plagne Centre an diesem Donnerstag, 24. Dezember, ein festliches Programm.\n\nVon 16 bis 17.30 Uhr können Kinder den Weihnachtsmann in seinem Chalet treffen und sich mit ihm fotografieren lassen. Um 17 Uhr sorgt ein Gospelkonzert für Stimmung, bevor um 18 Uhr in Plagne Centre die Christmette gefeiert wird.\n\nVom Studio in Aime 2000 bringt Sie der Télémétro in wenigen Minuten ohne Auto nach Plagne Centre. Da sich die Zeiten ändern können, prüfen Sie sie vor der Abfahrt beim Tourismusbüro. Frohe Weihnachten allen unseren Gästen.",
+        "nl": "In het kader van 'La Magie de Noël', georganiseerd door het toeristenbureau van de Grande Plagne van 21 tot 25 december, biedt Plagne Centre deze donderdag 24 december een feestelijk programma.\n\nVan 16 tot 17.30 uur kunnen kinderen de Kerstman ontmoeten en met hem op de foto gaan in zijn chalet. Om 17 uur zorgt een gospelconcert voor sfeer, voor de kerstmis om 18 uur in Plagne Centre.\n\nVanuit de studio in Aime 2000 brengt de Télémétro u in een paar minuten zonder auto naar Plagne Centre. Omdat de tijden kunnen veranderen, controleert u ze best bij het toeristenbureau voor vertrek. Fijne kerst aan al onze gasten.",
+        "it": "Nell'ambito de «La Magie de Noël», organizzata dall'ufficio del turismo della Grande Plagne dal 21 al 25 dicembre, Plagne Centre propone un programma di festa questo giovedì 24 dicembre.\n\nDalle 16 alle 17.30 i bambini possono incontrare Babbo Natale e farsi fotografare con lui nel suo chalet. Alle 17 un concerto gospel scalda l'atmosfera, prima della messa di Natale celebrata alle 18 a Plagne Centre.\n\nDallo studio di Aime 2000 il Télémétro vi porta a Plagne Centre in pochi minuti, senz'auto. Poiché gli orari possono cambiare, verificateli presso l'ufficio del turismo prima di partire. Buon Natale a tutti i nostri ospiti."
+      },
+      "source": "Office de tourisme de la Grande Plagne (via Explore Savoie)",
+      "url": "https://www.explore-savoie.com/evenements/la-magie-de-noel-432992/"
+    },
     {
       "id": "route-week-end-26-27-decembre-2026",
       "date": "2026-12-23",
