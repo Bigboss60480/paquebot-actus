@@ -1,22 +1,56 @@
 {
-  "updated": "2026-12-29T07:55:00.000Z",
+  "updated": "2026-12-30T08:05:00.000Z",
   "histoire": {
     "titre": {
-      "fr": "Avril 1960 : La Plagne repérée à ski",
-      "en": "April 1960: La Plagne scouted on skis",
-      "de": "April 1960: La Plagne auf Skiern erkundet",
-      "nl": "April 1960: La Plagne op ski's verkend",
-      "it": "Aprile 1960: La Plagne esplorata con gli sci"
+      "fr": "Le parachutage de mars 1944, fêté chaque 15 août",
+      "en": "The March 1944 parachute drop, remembered every 15 August",
+      "de": "Der Fallschirmabwurf vom März 1944, jedes Jahr am 15. August gewürdigt",
+      "nl": "De dropping van maart 1944, elk jaar herdacht op 15 augustus",
+      "it": "Il lancio paracadutato del marzo 1944, ricordato ogni 15 agosto"
     },
     "texte": {
-      "fr": "Avant le premier coup de pioche, il a fallu choisir les pentes. En avril 1960, le champion de ski Émile Allais vient repérer le site, entouré notamment du docteur Borrione, d'ingénieurs des Ponts et Chaussées et de deux champions du pays, Armand Regazzoni et Delphin Blanc. Le groupe ne se contente pas de regarder la montagne : tous descendent à ski ce qui deviendra les pistes du Biolley et de la Grande Rochette. Émile Allais restera ensuite conseiller technique de la jeune station, qui ouvrira avec deux téléskis et quatre pistes.",
-      "en": "Before the first spade hit the ground, the slopes had to be chosen. In April 1960, ski champion Émile Allais came to scout the site, accompanied by Doctor Borrione, engineers from the Ponts et Chaussées and two local champions, Armand Regazzoni and Delphin Blanc, among others. The group did not just look at the mountain: they all skied down what would become the Biolley and Grande Rochette runs. Émile Allais then stayed on as technical adviser to the young resort, which opened with two drag lifts and four runs.",
-      "de": "Vor dem ersten Spatenstich mussten die Hänge ausgewählt werden. Im April 1960 kam Skichampion Émile Allais, um das Gelände zu erkunden, begleitet unter anderem von Doktor Borrione, Ingenieuren der Ponts et Chaussées und zwei einheimischen Champions, Armand Regazzoni und Delphin Blanc. Die Gruppe betrachtete den Berg nicht nur: Alle fuhren auf Skiern die späteren Pisten Biolley und Grande Rochette hinunter. Émile Allais blieb danach technischer Berater des jungen Skiorts, der mit zwei Schleppliften und vier Pisten eröffnete.",
-      "nl": "Voor de eerste spadesteek moesten de hellingen gekozen worden. In april 1960 kwam skikampioen Émile Allais het terrein verkennen, onder meer samen met dokter Borrione, ingenieurs van de Ponts et Chaussées en twee plaatselijke kampioenen, Armand Regazzoni en Delphin Blanc. De groep keek niet alleen naar de berg: ze skieden allemaal af over wat later de pistes Biolley en Grande Rochette zouden worden. Émile Allais bleef daarna technisch adviseur van het jonge skioord, dat opende met twee sleepliften en vier pistes.",
-      "it": "Prima del primo colpo di piccone bisognava scegliere i pendii. Nell'aprile 1960 il campione di sci Émile Allais venne a esplorare il sito, accompagnato tra gli altri dal dottor Borrione, da ingegneri dei Ponts et Chaussées e da due campioni locali, Armand Regazzoni e Delphin Blanc. Il gruppo non si limitò a guardare la montagna: tutti scesero con gli sci lungo quelle che sarebbero diventate le piste del Biolley e della Grande Rochette. Émile Allais rimase poi consulente tecnico della giovane stazione, che aprì con due skilift e quattro piste."
+      "fr": "Pendant la Seconde Guerre mondiale, la vallée s'est distinguée par la présence de maquis et de mouvements de résistance. En mars 1944, des armes leur ont été parachutées. Ce souvenir n'a pas disparu avec l'arrivée de la station : chaque année, le 15 août, une commémoration de ce parachutage a lieu à Plagne Centre.",
+      "en": "During the Second World War, the valley stood out for its maquis and resistance movements. In March 1944, weapons were parachuted in for them. This memory did not fade with the arrival of the resort: every year, on 15 August, a commemoration of the parachute drop takes place in Plagne Centre.",
+      "de": "Im Zweiten Weltkrieg zeichnete sich das Tal durch Maquis und Widerstandsbewegungen aus. Im März 1944 wurden für sie Waffen per Fallschirm abgeworfen. Diese Erinnerung ist mit der Ankunft des Skiorts nicht verschwunden: Jedes Jahr am 15. August findet in Plagne Centre eine Gedenkfeier für diesen Abwurf statt.",
+      "nl": "Tijdens de Tweede Wereldoorlog onderscheidde de vallei zich door de aanwezigheid van maquis en verzetsbewegingen. In maart 1944 werden voor hen wapens gedropt. Die herinnering is met de komst van het skioord niet verdwenen: elk jaar op 15 augustus vindt in Plagne Centre een herdenking van deze dropping plaats.",
+      "it": "Durante la Seconda guerra mondiale la valle si distinse per la presenza di maquis e movimenti di resistenza. Nel marzo 1944 vennero loro paracadutate delle armi. Questo ricordo non è scomparso con l'arrivo della stazione: ogni anno, il 15 agosto, a Plagne Centre si tiene una commemorazione di quel lancio."
     }
   },
   "items": [
+    {
+      "id": "route-week-end-2-3-janvier-2027",
+      "date": "2026-12-30",
+      "cat": {
+        "fr": "Accès",
+        "en": "Access",
+        "de": "Anreise",
+        "nl": "Bereikbaarheid",
+        "it": "Accesso"
+      },
+      "title": {
+        "fr": "Samedi 2 janvier : journée rouge sur la route des stations",
+        "en": "Saturday 2 January: a red day on the road to the resorts",
+        "de": "Samstag, 2. Januar: roter Tag auf der Straße zu den Skiorten",
+        "nl": "Zaterdag 2 januari: rode dag op de weg naar de skioorden",
+        "it": "Sabato 2 gennaio: giornata rossa sulla strada delle stazioni"
+      },
+      "summary": {
+        "fr": "Bison Futé classe le samedi 2 janvier en rouge en Auvergne-Rhône-Alpes, aussi bien pour monter vers les stations que pour en redescendre. Le vendredi 1er et le dimanche 3 janvier s'annoncent bien plus calmes dans la région.",
+        "en": "Bison Futé rates Saturday 2 January red in Auvergne-Rhône-Alpes, both for driving up to the resorts and for coming back down. Friday 1 and Sunday 3 January look much calmer in the region.",
+        "de": "Bison Futé stuft Samstag, den 2. Januar, in Auvergne-Rhône-Alpes rot ein, sowohl für die Fahrt hinauf zu den Skiorten als auch für die Rückfahrt. Freitag, der 1., und Sonntag, der 3. Januar, dürften in der Region deutlich ruhiger sein.",
+        "nl": "Bison Futé schaalt zaterdag 2 januari in Auvergne-Rhône-Alpes rood in, zowel voor de rit naar de skioorden als voor de terugweg. Vrijdag 1 en zondag 3 januari zien er in de regio veel rustiger uit.",
+        "it": "Bison Futé classifica sabato 2 gennaio rosso in Auvergne-Rhône-Alpes, sia per salire verso le stazioni sia per scendere. Venerdì 1 e domenica 3 gennaio si annunciano molto più tranquilli nella regione."
+      },
+      "body": {
+        "fr": "Les vacances de Noël touchent à leur fin : la reprise des cours est fixée au lundi 4 janvier 2027 dans toutes les zones. Le samedi 2 janvier concentre donc de nombreux changements de séjour dans les stations de montagne.\n\nDans son calendrier 2027, Bison Futé classe ce samedi en rouge, c'est-à-dire en circulation très difficile, en Auvergne-Rhône-Alpes dans le sens des départs, celui qui mène vers les stations de ski en hiver, alors que la circulation reste habituelle dans le reste du pays. Dans le sens des retours, la journée est orange au niveau national et rouge en Auvergne-Rhône-Alpes ainsi qu'en Bourgogne et dans l'Est.\n\nLes jours voisins sont nettement plus calmes. Le vendredi 1er janvier est classé vert dans les deux sens. Le dimanche 3 janvier est également vert en Auvergne-Rhône-Alpes ; seule l'Île-de-France est annoncée en orange dans le sens des retours.\n\nLes prévisions détaillées, avec les axes et les horaires à éviter, sont publiées quelques jours avant chaque période chargée. Si vous arrivez au studio ou le quittez ce week-end, partir tôt ou décaler votre trajet au vendredi ou au dimanche peut vous faire gagner du temps. Pensez aussi à l'équipement hivernal pour la montée vers la station.",
+        "en": "The Christmas holidays are coming to an end: school resumes on Monday 4 January 2027 in all zones. Saturday 2 January therefore sees many changeovers in the mountain resorts.\n\nIn its 2027 calendar, Bison Futé rates this Saturday red, meaning very heavy traffic, in Auvergne-Rhône-Alpes in the outbound direction, the one leading to the ski resorts in winter, while traffic remains normal in the rest of the country. In the return direction, the day is orange nationally and red in Auvergne-Rhône-Alpes as well as in Burgundy and the East.\n\nThe surrounding days are much calmer. Friday 1 January is rated green in both directions. Sunday 3 January is also green in Auvergne-Rhône-Alpes; only the Île-de-France region is forecast orange in the return direction.\n\nDetailed forecasts, with the roads and times to avoid, are published a few days before each busy period. If you are arriving at or leaving the studio this weekend, setting off early or moving your journey to Friday or Sunday can save you time. Also remember winter equipment for the drive up to the resort.",
+        "de": "Die Weihnachtsferien gehen zu Ende: Der Unterricht beginnt in allen Zonen wieder am Montag, dem 4. Januar 2027. Am Samstag, dem 2. Januar, gibt es daher in den Bergorten viele Wechsel der Gäste.\n\nIn seinem Kalender 2027 stuft Bison Futé diesen Samstag in Auvergne-Rhône-Alpes in Hinrichtung rot ein, also mit sehr starkem Verkehr; im Winter ist das die Richtung zu den Skiorten. Im übrigen Land bleibt der Verkehr normal. In Rückrichtung ist der Tag landesweit orange und in Auvergne-Rhône-Alpes sowie in Burgund und im Osten rot.\n\nDie Nachbartage sind deutlich ruhiger. Freitag, der 1. Januar, ist in beiden Richtungen grün. Auch Sonntag, der 3. Januar, ist in Auvergne-Rhône-Alpes grün; nur für die Île-de-France wird in Rückrichtung Orange erwartet.\n\nDie detaillierten Prognosen mit den zu meidenden Strecken und Uhrzeiten werden einige Tage vor jeder Spitzenzeit veröffentlicht. Wenn Sie an diesem Wochenende im Studio ankommen oder abreisen, kann ein früher Start oder eine Fahrt am Freitag oder Sonntag Zeit sparen. Denken Sie auch an die Winterausrüstung für die Auffahrt zum Skiort.",
+        "nl": "De kerstvakantie loopt ten einde: de scholen gaan in alle zones weer open op maandag 4 januari 2027. Op zaterdag 2 januari wisselen daardoor veel gasten in de bergoorden.\n\nIn zijn kalender voor 2027 schaalt Bison Futé deze zaterdag in Auvergne-Rhône-Alpes rood in, dus zeer druk verkeer, in de heenrichting, die in de winter naar de skioorden leidt, terwijl het verkeer in de rest van het land normaal blijft. In de terugrichting is de dag landelijk oranje en rood in Auvergne-Rhône-Alpes en in Bourgogne en het oosten.\n\nDe dagen eromheen zijn veel rustiger. Vrijdag 1 januari is in beide richtingen groen. Ook zondag 3 januari is groen in Auvergne-Rhône-Alpes; alleen voor Île-de-France wordt in de terugrichting oranje verwacht.\n\nDe gedetailleerde prognoses, met de wegen en tijden om te vermijden, verschijnen enkele dagen voor elke drukke periode. Komt u dit weekend aan in de studio of vertrekt u, dan kan vroeg vertrekken of uw rit verschuiven naar vrijdag of zondag tijd besparen. Denk ook aan de winteruitrusting voor de rit naar het skioord.",
+        "it": "Le vacanze di Natale stanno per finire: le scuole riaprono lunedì 4 gennaio 2027 in tutte le zone. Sabato 2 gennaio concentra quindi molti cambi di soggiorno nelle stazioni di montagna.\n\nNel suo calendario 2027, Bison Futé classifica questo sabato rosso, cioè traffico molto difficile, in Auvergne-Rhône-Alpes nel senso delle partenze, quello che in inverno porta verso le stazioni sciistiche, mentre nel resto del paese la circolazione resta normale. Nel senso dei rientri, la giornata è arancione a livello nazionale e rossa in Auvergne-Rhône-Alpes, in Borgogna e nell'Est.\n\nI giorni vicini sono molto più tranquilli. Venerdì 1 gennaio è classificato verde in entrambe le direzioni. Anche domenica 3 gennaio è verde in Auvergne-Rhône-Alpes; solo l'Île-de-France è prevista arancione nel senso dei rientri.\n\nLe previsioni dettagliate, con gli assi e gli orari da evitare, vengono pubblicate qualche giorno prima di ogni periodo di punta. Se arrivate allo studio o lo lasciate questo fine settimana, partire presto o spostare il viaggio a venerdì o domenica può farvi guadagnare tempo. Ricordate anche l'equipaggiamento invernale per la salita verso la stazione."
+      },
+      "source": "Bison Futé - calendrier 2027",
+      "url": "https://www.bison-fute.gouv.fr/IMG/pdf/26306_Calendrier_2027_Bison_Fute_A3_-_v3-2.pdf"
+    },
     {
       "id": "noel-plagne-centre-24-decembre-2026",
       "date": "2026-12-24",
