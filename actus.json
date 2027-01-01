@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-31T08:00:00.000Z",
+  "updated": "2027-01-01T07:50:00.000Z",
   "histoire": {
     "titre": {
-      "fr": "La Superga de Longefoy, un air de Turin",
-      "en": "The Superga of Longefoy, a touch of Turin",
-      "de": "Die Superga von Longefoy, ein Hauch von Turin",
-      "nl": "De Superga van Longefoy, een vleugje Turijn",
-      "it": "La Superga di Longefoy, un tocco di Torino"
+      "fr": "Une vallée habitée depuis plus de 6 000 ans",
+      "en": "A valley inhabited for more than 6,000 years",
+      "de": "Ein Tal, das seit mehr als 6.000 Jahren bewohnt ist",
+      "nl": "Een vallei die al meer dan 6.000 jaar bewoond is",
+      "it": "Una valle abitata da oltre 6.000 anni"
     },
     "texte": {
-      "fr": "Sur une colline de Longefoy, au-dessus de la vallée, se dresse une petite chapelle au nom inattendu : La Superga. Érigée en 1853, elle est une réplique de la célèbre basilique de Superga, près de Turin, dont elle porte le nom. Un petit air de Piémont, à quelques kilomètres des pistes.",
-      "en": "On a hill in Longefoy, above the valley, stands a small chapel with an unexpected name: La Superga. Built in 1853, it is a replica of the famous Basilica of Superga, near Turin, whose name it bears. A touch of Piedmont, a few kilometres from the slopes.",
-      "de": "Auf einem Hügel in Longefoy, oberhalb des Tals, steht eine kleine Kapelle mit einem überraschenden Namen: La Superga. Sie wurde 1853 errichtet und ist eine Nachbildung der berühmten Basilika von Superga bei Turin, deren Namen sie trägt. Ein Hauch Piemont, wenige Kilometer von den Pisten entfernt.",
-      "nl": "Op een heuvel in Longefoy, boven de vallei, staat een kleine kapel met een onverwachte naam: La Superga. Ze werd in 1853 gebouwd en is een replica van de beroemde basiliek van Superga bij Turijn, waarvan ze de naam draagt. Een vleugje Piëmont, op een paar kilometer van de pistes.",
-      "it": "Su una collina di Longefoy, sopra la valle, sorge una piccola cappella dal nome inatteso: La Superga. Eretta nel 1853, è una replica della celebre basilica di Superga, vicino a Torino, di cui porta il nome. Un tocco di Piemonte, a pochi chilometri dalle piste."
+      "fr": "La station a soixante ans, mais la vallée à ses pieds est habitée depuis bien plus longtemps. Des hommes y vivaient dès le Néolithique : lors de fouilles menées en 1982, une sépulture datée du Ve millénaire avant notre ère y a été découverte. Plus tard, les Romains soumettront le peuple des Ceutrons, dont la capitale, Axima, deviendra Forum Claudii Ceutronum, l'ancêtre de la ville d'Aime.",
+      "en": "The resort is sixty years old, but the valley below it has been inhabited for much longer. People lived there as early as the Neolithic: during excavations carried out in 1982, a burial dating from the 5th millennium BC was discovered. Later, the Romans subdued the Ceutrones, whose capital, Axima, became Forum Claudii Ceutronum, the forerunner of the town of Aime.",
+      "de": "Der Skiort ist sechzig Jahre alt, doch das Tal zu seinen Füßen ist schon viel länger bewohnt. Bereits in der Jungsteinzeit lebten hier Menschen: Bei Ausgrabungen im Jahr 1982 wurde eine Grabstätte aus dem 5. Jahrtausend v. Chr. entdeckt. Später unterwarfen die Römer das Volk der Ceutronen, deren Hauptstadt Axima zu Forum Claudii Ceutronum wurde, dem Vorläufer der Stadt Aime.",
+      "nl": "Het skioord is zestig jaar oud, maar de vallei eronder is al veel langer bewoond. Er woonden al mensen in het neolithicum: bij opgravingen in 1982 werd er een graf uit het 5e millennium voor Christus ontdekt. Later onderwierpen de Romeinen het volk van de Ceutronen, wier hoofdstad Axima uitgroeide tot Forum Claudii Ceutronum, de voorloper van de stad Aime.",
+      "it": "La stazione ha sessant'anni, ma la valle ai suoi piedi è abitata da molto più tempo. Vi vivevano uomini già nel Neolitico: durante scavi condotti nel 1982 è stata scoperta una sepoltura risalente al V millennio a.C. Più tardi i Romani sottomisero il popolo dei Ceutroni, la cui capitale, Axima, divenne Forum Claudii Ceutronum, antenata della città di Aime."
     }
   },
   "items": [
